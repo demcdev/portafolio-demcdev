@@ -7,11 +7,11 @@ const GITHUB_URL = "https://github.com/DemcCode"
 const EMAIL = "demcdev@gmail.com"
 const CV_URL = "/files/CV_DiegoMora_FrontendDeveloper.pdf"
 
+// One shape for every action: same height, border width, padding and weight.
 const baseBtn =
-  "inline-flex items-center justify-center gap-2 rounded-md px-5 min-h-11 text-sm md:text-base font-semibold transition-colors"
-const primaryBtn = `${baseBtn} bg-brand-strong text-white hover:bg-brand-strong/90`
-const strongBtn = `${baseBtn} border-2 border-foreground/80 bg-background text-foreground hover:border-brand-strong hover:bg-brand/10 hover:text-brand-strong`
-const ghostBtn = `${baseBtn} border border-border bg-background text-foreground hover:border-brand-strong hover:text-brand-strong`
+  "inline-flex items-center justify-center gap-2 rounded-md border-2 px-5 min-h-11 text-sm md:text-base font-semibold transition-colors"
+const primaryBtn = `${baseBtn} border-brand-strong bg-brand-strong text-white hover:bg-brand-strong/90 hover:border-brand-strong/90`
+const secondaryBtn = `${baseBtn} border-border bg-background text-foreground hover:border-brand-strong hover:text-brand-strong`
 
 const chip =
   "inline-flex items-center gap-2 rounded-full border border-border/70 bg-background px-3 py-1.5 text-sm font-medium text-foreground"
@@ -48,15 +48,15 @@ export function Footer() {
               <Mail className="w-4 h-4" aria-hidden="true" />
               {t("footer.email")}
             </a>
-            <a href={CV_URL} download className={strongBtn}>
+            <a href={CV_URL} download className={secondaryBtn}>
               <FileDown className="w-4 h-4" aria-hidden="true" />
               {t("footer.resume")}
             </a>
-            <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer" className={ghostBtn}>
+            <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer" className={secondaryBtn}>
               <Linkedin className="w-4 h-4" aria-hidden="true" />
               LinkedIn
             </a>
-            <a href={GITHUB_URL} target="_blank" rel="noopener noreferrer" className={ghostBtn}>
+            <a href={GITHUB_URL} target="_blank" rel="noopener noreferrer" className={secondaryBtn}>
               <Github className="w-4 h-4" aria-hidden="true" />
               GitHub
             </a>
