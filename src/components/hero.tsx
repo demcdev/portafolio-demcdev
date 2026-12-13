@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button"
 import { useTranslation } from "react-i18next"
+import { Download, Mail, Sparkles } from "lucide-react"
 
 export function Hero() {
   const { t } = useTranslation()
@@ -23,18 +24,24 @@ export function Hero() {
             <h1 className="text-4xl sm:text-5xl md:text-7xl font-black mb-3 md:mb-4 tracking-tight leading-tight text-foreground animate-reveal-up" style={{ animationDelay: '300ms', opacity: 0 }}>
               {t("hero.role")}
             </h1>
-            <p className="text-base md:text-xl text-muted-foreground font-medium mb-6 md:mb-10 animate-reveal-up" style={{ animationDelay: '350ms', opacity: 0 }}>
+            <p className="text-base md:text-xl text-muted-foreground font-medium mb-4 animate-reveal-up" style={{ animationDelay: '350ms', opacity: 0 }}>
               {t("hero.tagline")}
+            </p>
+            <p className="inline-flex items-start md:items-center gap-2 text-left rounded-2xl md:rounded-full bg-brand/10 text-brand-strong px-4 py-2 text-sm md:text-base font-semibold mb-6 md:mb-10 animate-reveal-up" style={{ animationDelay: '375ms', opacity: 0 }}>
+              <Sparkles className="w-4 h-4 shrink-0 mt-0.5 md:mt-0" aria-hidden="true" />
+              {t("hero.ai")}
             </p>
             
             <div className="flex flex-wrap justify-center md:justify-start gap-3 md:gap-4 animate-reveal-up" style={{ animationDelay: '400ms', opacity: 0 }}>
               <Button asChild className="bg-brand-strong hover:bg-brand-strong/90 text-white h-12 md:h-14 rounded-md px-8 text-lg font-semibold border-none transition-all hover-lift w-full sm:w-auto">
                 <a href="mailto:demcdev@gmail.com">
+                  <Mail className="w-5 h-5" aria-hidden="true" />
                   {t("header.contact")}
                 </a>
               </Button>
-              <Button asChild variant="outline" className="border-border text-foreground hover:bg-muted h-12 md:h-14 rounded-md px-8 text-lg font-semibold transition-all hover-lift w-full sm:w-auto">
+              <Button asChild variant="outline" className="group/cv bg-background border-2 border-foreground/80 text-foreground hover:border-brand-strong hover:bg-brand/10 hover:text-brand-strong h-12 md:h-14 rounded-md px-8 text-lg font-semibold transition-all hover-lift w-full sm:w-auto">
                 <a href="/files/CV_DiegoMora_FrontendDeveloper.pdf" download>
+                  <Download className="w-5 h-5 transition-transform group-hover/cv:translate-y-0.5" aria-hidden="true" />
                   {t("hero.myResume")}
                 </a>
               </Button>

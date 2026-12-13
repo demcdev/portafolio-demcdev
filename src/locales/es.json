@@ -12,7 +12,8 @@
     "im": "Soy Diego Mora",
     "role": "Frontend Developer",
     "tagline": "Mid-level · React · TypeScript · eCommerce en VTEX IO y Shopify",
-    "myResume": "Mi currículum"
+    "myResume": "Mi currículum",
+    "ai": "Uso IA a diario: Claude Code, agentes, MCP y plugins"
   },
   "about": {
     "title": "Sobre mí",
@@ -98,7 +99,16 @@
   "stack": {
     "toolkit": "Stack",
     "title": "Tecnologías",
-    "subtitle": "Las herramientas con las que trabajo a diario en frontend y eCommerce, y las que uso en backend mientras aprendo."
+    "subtitle": "Las herramientas con las que trabajo a diario en frontend y eCommerce, y las que uso en backend mientras aprendo.",
+    "aiTitle": "IA en mi día a día",
+    "aiSubtitle": "Herramientas que uso a diario para desarrollar, documentar, probar y revisar código.",
+    "ai": {
+      "claudeCode": "Claude Code",
+      "cursor": "Cursor",
+      "agents": "Agentes de IA",
+      "mcp": "Servidores MCP",
+      "plugins": "Plugins y skills"
+    }
   },
   "footer": {
     "ctaTitle": "¿Buscas un Frontend Developer con React y TypeScript?",

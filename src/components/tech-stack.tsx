@@ -1,4 +1,13 @@
 import { useTranslation } from "react-i18next"
+import { Bot, MousePointer2, Plug, Puzzle, SquareTerminal, type LucideIcon } from "lucide-react"
+
+const AI_TOOLS: { key: string; icon: LucideIcon }[] = [
+  { key: "claudeCode", icon: SquareTerminal },
+  { key: "cursor", icon: MousePointer2 },
+  { key: "agents", icon: Bot },
+  { key: "mcp", icon: Plug },
+  { key: "plugins", icon: Puzzle },
+]
 
 const technologies = [
   { name: "React", icon: "/tech/React.svg" },
@@ -50,11 +59,34 @@ export function TechStack() {
                   className="w-full h-full object-contain filter group-hover:grayscale-0 transition-all duration-300"
                 />
               </div>
-              <span className="text-[10px] md:text-xs font-medium text-muted-foreground group-hover:text-foreground transition-colors text-center leading-tight">
+              <span className="text-xs font-medium text-muted-foreground group-hover:text-foreground transition-colors text-center leading-tight">
                 {tech.name}
               </span>
             </div>
           ))}
+        </div>
+
+        {/* AI tools */}
+        <div className="mt-12 md:mt-16 rounded-3xl border border-brand/25 bg-brand/5 p-5 md:p-8 reveal">
+          <div className="text-center md:text-left mb-6">
+            <h3 className="text-xl md:text-2xl font-bold text-foreground">{t("stack.aiTitle")}</h3>
+            <p className="mt-2 mb-0 text-sm md:text-base text-muted-foreground">{t("stack.aiSubtitle")}</p>
+          </div>
+          <ul className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2 md:gap-4">
+            {AI_TOOLS.map(({ key, icon: Icon }) => (
+              <li
+                key={key}
+                className="flex items-center gap-3 rounded-2xl bg-card border border-border/60 px-3 py-3 md:px-4 md:py-4 shadow-sm"
+              >
+                <span className="flex items-center justify-center size-9 md:size-10 shrink-0 rounded-xl bg-brand/15 text-brand-strong">
+                  <Icon className="w-5 h-5" aria-hidden="true" />
+                </span>
+                <span className="text-sm md:text-[0.95rem] font-semibold text-foreground leading-tight">
+                  {t(`stack.ai.${key}`)}
+                </span>
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
     </section>
