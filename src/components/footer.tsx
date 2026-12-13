@@ -1,5 +1,6 @@
-import { Bot, FileDown, Github, Linkedin, Mail, Plug } from "lucide-react"
+import { FileDown, Github, Linkedin, Mail } from "lucide-react"
 import { useTranslation } from "react-i18next"
+import { AI_TOOLS } from "@/lib/ai-tools"
 
 const LINKEDIN_URL = "https://www.linkedin.com/in/demcdev/"
 const GITHUB_URL = "https://github.com/DemcCode"
@@ -29,22 +30,16 @@ export function Footer() {
 
           <div className="mt-6" aria-label={t("footer.aiLabel")} role="group">
             <ul className="flex flex-wrap justify-center gap-2">
-              <li className={chip}>
-                <img src="/tech/Claude.svg" alt="" className="w-4 h-4" />
-                Claude Code
-              </li>
-              <li className={chip}>
-                <img src="/tech/Cursor.svg" alt="" className="w-4 h-4" />
-                Cursor
-              </li>
-              <li className={chip}>
-                <Bot className="w-4 h-4 text-brand-strong" aria-hidden="true" />
-                {t("footer.agents")}
-              </li>
-              <li className={chip}>
-                <Plug className="w-4 h-4 text-brand-strong" aria-hidden="true" />
-                {t("footer.mcp")}
-              </li>
+              {AI_TOOLS.map(({ key, icon: Icon }) => (
+                <li key={key} className={chip}>
+                  {typeof Icon === "string" ? (
+                    <img src={Icon} alt="" className="w-4 h-4" />
+                  ) : (
+                    <Icon className="w-4 h-4 text-brand-strong" aria-hidden="true" />
+                  )}
+                  {t(`stack.ai.${key}`)}
+                </li>
+              ))}
             </ul>
           </div>
 

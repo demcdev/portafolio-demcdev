@@ -1,13 +1,5 @@
 import { useTranslation } from "react-i18next"
-import { Bot, Plug, Puzzle, type LucideIcon } from "lucide-react"
-
-const AI_TOOLS: { key: string; icon: LucideIcon | string }[] = [
-  { key: "claudeCode", icon: "/tech/Claude.svg" },
-  { key: "cursor", icon: "/tech/Cursor.svg" },
-  { key: "agents", icon: Bot },
-  { key: "mcp", icon: Plug },
-  { key: "plugins", icon: Puzzle },
-]
+import { AI_TOOLS } from "@/lib/ai-tools"
 
 const technologies = [
   { name: "React", icon: "/tech/React.svg" },

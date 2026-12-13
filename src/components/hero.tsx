@@ -27,7 +27,7 @@ export function Hero() {
             <p className="text-base md:text-xl text-muted-foreground font-medium mb-4 animate-reveal-up" style={{ animationDelay: '350ms', opacity: 0 }}>
               {t("hero.tagline")}
             </p>
-            <p className="inline-flex items-start md:items-center gap-2 text-left rounded-2xl md:rounded-full bg-brand/10 text-brand-strong px-4 py-2 text-sm md:text-base font-semibold mb-6 md:mb-10 animate-reveal-up" style={{ animationDelay: '375ms', opacity: 0 }}>
+            <p className="inline-flex items-start md:items-center gap-2 text-left text-balance rounded-2xl bg-brand/10 text-brand-strong px-4 py-2 text-sm md:text-base font-semibold mb-6 md:mb-10 animate-reveal-up" style={{ animationDelay: '375ms', opacity: 0 }}>
               <Sparkles className="w-4 h-4 shrink-0 mt-0.5 md:mt-0" aria-hidden="true" />
               {t("hero.ai")}
             </p>
