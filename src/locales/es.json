@@ -15,7 +15,7 @@
     "hello": "Hola",
     "im": "Soy Diego Mora",
     "role": "Frontend Developer",
-    "tagline": "Mid-level · React · TypeScript · eCommerce en VTEX IO y Shopify",
+    "tagline": "Mid-level · React · TypeScript · Angular · Especialidad en eCommerce (VTEX IO y Shopify)",
     "myResume": "Mi currículum",
     "ai": "Uso IA a diario con:",
     "greeting": "Hola, soy Diego Mora",
@@ -23,14 +23,14 @@
   },
   "about": {
     "title": "Sobre mí",
-    "description": "Soy desarrollador frontend semi senior (mid-level) especializado en React y TypeScript. Construyo interfaces de eCommerce rápidas, accesibles y fáciles de usar para marcas que venden en VTEX IO y Shopify.\n\nLlevo más de 6 años en desarrollo frontend, primero en banca digital con Angular (Bancolombia, Banco BHD) y hoy en eCommerce en Tita Media. Uso Claude Code y Cursor con agentes de IA, servidores MCP, skills y plugins para desarrollar, documentar y probar, y reviso cada cambio antes de integrarlo.\n\nBusco un rol remoto como Frontend Developer en producto o eCommerce. Estudio Ingeniería de Sistemas en la UNAD.",
+    "description": "Soy desarrollador frontend semi senior (mid-level) con React, TypeScript y Angular, con especialidad en eCommerce (VTEX IO y Shopify). Construyo interfaces web rápidas, accesibles y fáciles de usar.\n\nLlevo más de 6 años en desarrollo frontend, primero en banca digital con Angular (Bancolombia, Banco BHD) y hoy en eCommerce en Tita Media. Uso Claude Code y Cursor con agentes de IA, servidores MCP, skills y plugins para desarrollar, documentar y probar, y reviso cada cambio antes de integrarlo. También tengo experiencia en Next.js con VTEX FastStore y he hecho servicios middleware con Node.js. En proyectos personales como Citas Go uso Next.js y React Native.\n\nBusco un rol remoto como Frontend Developer en producto o eCommerce. Estudio Ingeniería de Sistemas en la UNAD.",
     "services": [
       {
         "title": "Frontend con React y TypeScript",
         "subtitle": "Componentes reutilizables, GraphQL y buenas prácticas"
       },
       {
-        "title": "eCommerce en VTEX IO y Shopify",
+        "title": "Especialidad en eCommerce: VTEX IO y Shopify",
         "subtitle": "Rendimiento, accesibilidad y SEO técnico medidos en Lighthouse"
       },
       {
@@ -187,7 +187,7 @@
     "frontend": "Frontend",
     "ecommerce": "eCommerce",
     "ai": "IA en mi día a día",
-    "backend": "Backend · aprendiendo"
+    "backend": "Backend · Node.js"
   },
   "projectsUi": {
     "filters": {

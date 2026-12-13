@@ -20,11 +20,12 @@ const GROUPS: { key: string; items: Item[]; wide?: boolean; accent?: boolean }[]
       t_("CSS", "CSS"),
       t_("Sass", "Sass"),
       t_("Angular", "Angular"),
+      t_("React Native", "React"),
       { ...t_("Astro", "Astromd"), invertLight: true },
       t_("GitHub", "GitHub", true),
     ],
   },
-  { key: "ecommerce", items: [t_("VTEX IO", "Vtex"), t_("Shopify", "Shopify"), t_("GraphQL", "GraphQL")] },
+  { key: "ecommerce", items: [t_("VTEX IO", "Vtex"), t_("FastStore", "Vtex"), t_("Shopify", "Shopify"), t_("GraphQL", "GraphQL")] },
   { key: "ai", accent: true, wide: true, items: [] },
   { key: "backend", items: [t_("Node.js", "NodeJS"), t_("Express", "Express", true), t_("MongoDB", "MongoDB")] },
 ]
