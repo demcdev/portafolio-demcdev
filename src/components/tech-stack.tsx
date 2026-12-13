@@ -25,7 +25,7 @@ export function TechStack() {
 
   return (
     <section id="stack" className="py-8 md:py-16 bg-muted/30">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-6xl mx-auto px-5 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center mb-12">
           <h2 className="section-title">

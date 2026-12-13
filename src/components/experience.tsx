@@ -13,7 +13,7 @@ export function Experience() {
 
   return (
     <section id="experience" className="py-8 md:py-16 bg-muted/30">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-6xl mx-auto px-5 sm:px-6 lg:px-8">
         <div className="mb-10">
           <h2 className="section-title mb-4">
             {t("experience.title")}

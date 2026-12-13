@@ -6,7 +6,7 @@ export function Hero() {
 
   return (
     <section className="relative bg-muted/30 pt-6 md:pt-12 pb-8 overflow-hidden">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-6xl mx-auto px-5 sm:px-6 lg:px-8">
         <div className="flex flex-col-reverse md:flex-row items-center justify-between gap-12 min-h-[500px]">
           {/* Left Content */}
           <div className="flex-1 text-center md:text-left z-10">
@@ -28,12 +28,12 @@ export function Hero() {
             </p>
             
             <div className="flex flex-wrap justify-center md:justify-start gap-3 md:gap-4 animate-reveal-up" style={{ animationDelay: '400ms', opacity: 0 }}>
-              <Button asChild className="bg-brand-strong hover:bg-brand-strong/90 text-white rounded-md px-8 py-4 md:py-6 text-lg font-semibold border-none transition-all hover-lift w-full sm:w-auto">
+              <Button asChild className="bg-brand-strong hover:bg-brand-strong/90 text-white h-12 md:h-14 rounded-md px-8 text-lg font-semibold border-none transition-all hover-lift w-full sm:w-auto">
                 <a href="mailto:demcdev@gmail.com">
                   {t("header.contact")}
                 </a>
               </Button>
-              <Button asChild variant="outline" className="border-border text-foreground hover:bg-muted rounded-md px-8 py-4 md:py-6 text-lg font-semibold transition-all hover-lift w-full sm:w-auto">
+              <Button asChild variant="outline" className="border-border text-foreground hover:bg-muted h-12 md:h-14 rounded-md px-8 text-lg font-semibold transition-all hover-lift w-full sm:w-auto">
                 <a href="/files/CV_DiegoMora_FrontendDeveloper.pdf" download>
                   {t("hero.myResume")}
                 </a>

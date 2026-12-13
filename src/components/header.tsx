@@ -22,12 +22,12 @@ export function Header() {
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-border">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-6xl mx-auto px-5 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
-          <a href="#" className="flex items-center gap-2 font-semibold text-lg text-foreground">
+          <a href="#" aria-label="Diego Mora" className="flex items-center justify-center size-11 -ml-1.5 font-semibold text-lg text-foreground">
             <div className="w-8 h-8 rounded-lg bg-teal flex items-center justify-center border-4 border-brand/40">
-              <img src="/logo-dm.png" alt="Logo" className="object-contain" />
+              <img src="/logo-dm.png" alt="" className="object-contain" />
             </div>
           </a>
 
@@ -37,7 +37,7 @@ export function Header() {
               <a
                 key={link.href}
                 href={link.href}
-                className="text-sm text-muted-foreground hover:text-foreground transition-colors"
+                className="inline-flex items-center min-h-11 text-sm text-muted-foreground hover:text-foreground transition-colors"
               >
                 {link.label}
               </a>
@@ -50,7 +50,8 @@ export function Header() {
               variant="ghost"
               size="icon"
               onClick={toggleLanguage}
-              className="rounded-lg cursor-pointer"
+              className="size-11 rounded-lg cursor-pointer"
+              aria-label={i18n.language === "en" ? "Cambiar a Español" : "Switch to English"}
               title={i18n.language === "en" ? "Cambiar a Español" : "Switch to English"}
             >
               <Languages className="w-5 h-5" />
@@ -63,13 +64,15 @@ export function Header() {
               variant="ghost"
               size="icon"
               onClick={toggleLanguage}
-              className="rounded-full"
+              className="size-11 rounded-full"
+              aria-label={i18n.language === "en" ? "Cambiar a Español" : "Switch to English"}
             >
               <Languages className="w-5 h-5" />
             </Button>
             <button
               type="button"
-              className="p-2"
+              className="inline-flex items-center justify-center size-11 -mr-2.5"
+              aria-expanded={isMenuOpen}
               onClick={() => setIsMenuOpen(!isMenuOpen)}
               aria-label={t("header.toggleMenu")}
             >
@@ -80,13 +83,13 @@ export function Header() {
 
         {/* Mobile Navigation */}
         {isMenuOpen && (
-          <nav className="md:hidden py-4 border-t border-border">
-            <div className="flex flex-col gap-4">
+          <nav className="md:hidden py-2 border-t border-border">
+            <div className="flex flex-col">
               {navLinks.map((link) => (
                 <a
                   key={link.href}
                   href={link.href}
-                  className="text-sm text-muted-foreground hover:text-foreground transition-colors"
+                  className="flex items-center min-h-11 text-base text-muted-foreground hover:text-foreground transition-colors"
                   onClick={() => setIsMenuOpen(false)}
                 >
                   {link.label}

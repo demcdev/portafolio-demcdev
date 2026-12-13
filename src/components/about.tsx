@@ -11,7 +11,7 @@ export function About() {
 
   return (
     <section id="about" className="py-8 md:py-16 bg-muted/30 text-foreground overflow-hidden">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-6xl mx-auto px-5 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-20">
           {/* Left Column - Content (Title + Description + Stats) */}
           <div className="flex flex-col order-1 md:order-2 reveal-right" style={{ transitionDelay: '300ms' }}>

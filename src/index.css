@@ -208,31 +208,10 @@
     h2 { font-size: var(--text-2xl); }
     h3 { font-size: var(--text-xl); }
     h4 { font-size: var(--text-lg); }
-    
-    /* Global spacing adjustments for mobile */
-    section {
-      padding-top: 0.75rem !important;
-      padding-bottom: 0.75rem !important;
-    }
   }
 }
 
 @layer components {
-  /* Ensure touch targets meet WCAG standards (min 44px) */
-  button, a {
-    min-height: 2.75rem; /* ~44px */
-    display: inline-flex;
-    align-items: center;
-  }
-
-  /* Mobile-specific layout fixes */
-  @media (max-width: 640px) {
-    .max-w-6xl {
-      padding-left: 1.25rem !important;
-      padding-right: 1.25rem !important;
-    }
-  }
-  
   /* Section headings: one scale for every section */
   .section-title {
     font-family: var(--font-display);

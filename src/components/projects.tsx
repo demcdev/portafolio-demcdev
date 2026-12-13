@@ -119,14 +119,14 @@ const PROJECTS: Project[] = [
 ]
 
 const linkClass =
-  "inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white border border-white/30 rounded-xl px-4 py-2 text-sm font-bold transition-all w-fit"
+  "inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white border border-white/30 rounded-xl px-4 min-h-11 text-sm font-bold transition-all w-fit"
 
 export function Projects() {
   const { t } = useTranslation()
 
   return (
     <section id="work" className="py-8 md:py-16 bg-muted/30">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-6xl mx-auto px-5 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="flex items-end justify-center mb-10 reveal">
           <div>
