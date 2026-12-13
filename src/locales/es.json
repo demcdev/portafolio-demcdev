@@ -6,7 +6,6 @@
     "about": "Sobre mí",
     "contact": "Contacto",
     "toggleMenu": "Alternar menú",
-    "workflow": "Flujo IA",
     "search": "Buscar o ir a…",
     "themeToDark": "Activar modo oscuro",
     "themeToLight": "Activar modo claro",
@@ -182,70 +181,6 @@
       }
     ],
     "done": "Tarea lista: probada, auditada, documentada y revisada por mí"
-  },
-  "workflow": {
-    "title": "Cómo trabajo con IA",
-    "subtitle": "La IA acelera cada paso; las decisiones y la revisión final son mías.",
-    "tablist": "Pasos del flujo de trabajo",
-    "toolsLabel": "Herramientas",
-    "steps": [
-      {
-        "title": "Requerimiento",
-        "text": "Entiendo el problema con negocio o diseño y lo convierto en criterios de aceptación claros.",
-        "command": "criterio: el usuario ajusta cantidades sin duplicar productos",
-        "tools": [
-          "Scrum"
-        ]
-      },
-      {
-        "title": "Plan con agente",
-        "text": "Le pido a Claude Code un plan sobre el código real: archivos afectados, riesgos y pasos. Lo ajusto antes de escribir una línea.",
-        "command": "claude \"planea el fix del minicart\"",
-        "tools": [
-          "Claude Code",
-          "Agentes de IA"
-        ]
-      },
-      {
-        "title": "Implementación",
-        "text": "Desarrollo y refactorizo con Claude Code y Cursor. Las skills y plugins aplican las convenciones del proyecto.",
-        "command": "edita Minicart.tsx · addToCart.ts",
-        "tools": [
-          "Claude Code",
-          "Cursor",
-          "Skills y plugins"
-        ]
-      },
-      {
-        "title": "Pruebas",
-        "text": "Genero pruebas, analizo la calidad y la cobertura con Sonar y verifico la interfaz en el navegador con servidores MCP como Playwright, en móvil y escritorio.",
-        "command": "playwright: móvil 375 px · escritorio 1440 px",
-        "tools": [
-          "Servidores MCP",
-          "Playwright",
-          "Sonar"
-        ]
-      },
-      {
-        "title": "Revisión",
-        "text": "Un agente documenta el cambio. Yo reviso cada cambio antes de integrarlo: el diff, la documentación, la accesibilidad y el rendimiento en Lighthouse.",
-        "command": "git diff · lighthouse",
-        "tools": [
-          "Git",
-          "Lighthouse"
-        ]
-      },
-      {
-        "title": "Producción",
-        "text": "Integro, despliego y mido el resultado en la tienda.",
-        "command": "git push · deploy",
-        "tools": [
-          "Git",
-          "VTEX IO",
-          "Shopify"
-        ]
-      }
-    ]
   },
   "stackGroups": {
     "frontend": "Frontend",

@@ -14,7 +14,6 @@ export function Header() {
 
   const navLinks = [
     { href: "#about", label: t("header.about") },
-    { href: "#workflow", label: t("header.workflow") },
     { href: "#stack", label: t("header.stack") },
     { href: "#work", label: t("header.work") },
     { href: "#experience", label: t("header.experience") },

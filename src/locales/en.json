@@ -6,7 +6,6 @@
     "about": "About",
     "contact": "Contact",
     "toggleMenu": "Toggle menu",
-    "workflow": "AI workflow",
     "search": "Search or jump to…",
     "themeToDark": "Switch to dark mode",
     "themeToLight": "Switch to light mode",
@@ -182,70 +181,6 @@
       }
     ],
     "done": "Task done: tested, audited, documented and reviewed by me"
-  },
-  "workflow": {
-    "title": "How I work with AI",
-    "subtitle": "AI speeds up every step; the decisions and the final review are mine.",
-    "tablist": "Workflow steps",
-    "toolsLabel": "Tools",
-    "steps": [
-      {
-        "title": "Requirement",
-        "text": "I understand the problem with business or design and turn it into clear acceptance criteria.",
-        "command": "criteria: users change quantities without duplicated products",
-        "tools": [
-          "Scrum"
-        ]
-      },
-      {
-        "title": "Plan with an agent",
-        "text": "I ask Claude Code for a plan on the real codebase: affected files, risks and steps. I adjust it before writing a line.",
-        "command": "claude \"plan the minicart fix\"",
-        "tools": [
-          "Claude Code",
-          "AI agents"
-        ]
-      },
-      {
-        "title": "Implementation",
-        "text": "I build and refactor with Claude Code and Cursor. Skills and plugins apply the project conventions.",
-        "command": "edit Minicart.tsx · addToCart.ts",
-        "tools": [
-          "Claude Code",
-          "Cursor",
-          "Skills & plugins"
-        ]
-      },
-      {
-        "title": "Testing",
-        "text": "I generate tests, analyze quality and coverage with Sonar and check the interface in the browser with MCP servers like Playwright, on mobile and desktop.",
-        "command": "playwright: mobile 375px · desktop 1440px",
-        "tools": [
-          "MCP servers",
-          "Playwright",
-          "Sonar"
-        ]
-      },
-      {
-        "title": "Review",
-        "text": "An agent documents the change. I review every change before merging it: the diff, the docs, accessibility and performance in Lighthouse.",
-        "command": "git diff · lighthouse",
-        "tools": [
-          "Git",
-          "Lighthouse"
-        ]
-      },
-      {
-        "title": "Production",
-        "text": "I merge, deploy and measure the result in the store.",
-        "command": "git push · deploy",
-        "tools": [
-          "Git",
-          "VTEX IO",
-          "Shopify"
-        ]
-      }
-    ]
   },
   "stackGroups": {
     "frontend": "Frontend",

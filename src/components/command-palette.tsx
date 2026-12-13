@@ -15,7 +15,6 @@ import {
   Search,
   SunMoon,
   User,
-  Workflow,
   type LucideIcon,
 } from "lucide-react"
 import { OPEN_PALETTE_EVENT, toggleTheme } from "@/lib/theme"
@@ -41,7 +40,6 @@ export function CommandPalette() {
     () => [
       { id: "top", label: t("palette.top"), group: "nav", icon: Home, run: go("#") },
       { id: "about", label: t("header.about"), group: "nav", icon: User, run: go("#about") },
-      { id: "workflow", label: t("header.workflow"), group: "nav", icon: Workflow, run: go("#workflow") },
       { id: "stack", label: t("header.stack"), group: "nav", icon: Layers, run: go("#stack") },
       { id: "work", label: t("header.work"), group: "nav", icon: FolderOpen, run: go("#work") },
       { id: "experience", label: t("header.experience"), group: "nav", icon: Briefcase, run: go("#experience") },
