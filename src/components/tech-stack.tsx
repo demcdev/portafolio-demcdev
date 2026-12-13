@@ -1,9 +1,9 @@
 import { useTranslation } from "react-i18next"
-import { Bot, MousePointer2, Plug, Puzzle, SquareTerminal, type LucideIcon } from "lucide-react"
+import { Bot, Plug, Puzzle, type LucideIcon } from "lucide-react"
 
-const AI_TOOLS: { key: string; icon: LucideIcon }[] = [
-  { key: "claudeCode", icon: SquareTerminal },
-  { key: "cursor", icon: MousePointer2 },
+const AI_TOOLS: { key: string; icon: LucideIcon | string }[] = [
+  { key: "claudeCode", icon: "/tech/Claude.svg" },
+  { key: "cursor", icon: "/tech/Cursor.svg" },
   { key: "agents", icon: Bot },
   { key: "mcp", icon: Plug },
   { key: "plugins", icon: Puzzle },
@@ -78,8 +78,16 @@ export function TechStack() {
                 key={key}
                 className="flex items-center gap-3 rounded-2xl bg-card border border-border/60 px-3 py-3 md:px-4 md:py-4 shadow-sm"
               >
-                <span className="flex items-center justify-center size-9 md:size-10 shrink-0 rounded-xl bg-brand/15 text-brand-strong">
-                  <Icon className="w-5 h-5" aria-hidden="true" />
+                <span
+                  className={`flex items-center justify-center size-9 md:size-10 shrink-0 rounded-xl ${
+                    typeof Icon === "string" ? "bg-background border border-border/70" : "bg-brand/15 text-brand-strong"
+                  }`}
+                >
+                  {typeof Icon === "string" ? (
+                    <img src={Icon} alt="" className="w-5 h-5" />
+                  ) : (
+                    <Icon className="w-5 h-5" aria-hidden="true" />
+                  )}
                 </span>
                 <span className="text-sm md:text-[0.95rem] font-semibold text-foreground leading-tight">
                   {t(`stack.ai.${key}`)}

@@ -111,9 +111,12 @@
     }
   },
   "footer": {
-    "ctaTitle": "Looking for a React & TypeScript Frontend Developer?",
-    "ctaSubtitle": "Open to remote roles. Send me an email or download my resume.",
+    "ctaTitle": "Looking for a Frontend Developer with React, TypeScript and AI?",
+    "ctaSubtitle": "Open to remote roles. I work with AI every day to ship features faster, with tests and a review of every change.",
     "email": "Email",
-    "resume": "Resume"
+    "resume": "Resume",
+    "aiLabel": "My AI workflow",
+    "agents": "Agents",
+    "mcp": "MCP"
   }
 }

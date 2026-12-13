@@ -111,9 +111,12 @@
     }
   },
   "footer": {
-    "ctaTitle": "¿Buscas un Frontend Developer con React y TypeScript?",
-    "ctaSubtitle": "Disponible para roles remotos. Escríbeme o descarga mi CV.",
+    "ctaTitle": "¿Buscas un Frontend Developer con React, TypeScript e IA?",
+    "ctaSubtitle": "Disponible para roles remotos. Trabajo con IA a diario para entregar funcionalidades más rápido, con pruebas y revisión de cada cambio.",
     "email": "Email",
-    "resume": "Currículum"
+    "resume": "Currículum",
+    "aiLabel": "Mi flujo con IA",
+    "agents": "Agentes",
+    "mcp": "MCP"
   }
 }
