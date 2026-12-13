@@ -192,6 +192,12 @@
 
 /* --- Mobile First & Responsive Adjustments --- */
 @layer base {
+  /* Tailwind 4 resets buttons to the arrow cursor; show the hand on anything clickable */
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]) {
+    cursor: pointer;
+  }
+
   /* Prevent horizontal overflow globally */
   html, body {
     overflow-x: clip;
