@@ -122,41 +122,53 @@
     "aiLabel": "Mi flujo con IA"
   },
   "terminal": {
-    "title": "claude-code · tienda-vtex",
+    "title": "claude-code · tienda-trendy",
     "label": "Sesión de ejemplo",
     "replay": "Repetir",
-    "aria": "Sesión de ejemplo de desarrollo con Claude Code",
-    "prompt": "Corrige la duplicación de productos con attachments en el minicart",
+    "aria": "Sesión de ejemplo: cambio del logo del header en la tienda Trendy con Claude Code",
+    "intro": "Así trabajo con un agente de IA: yo pido y reviso, el agente propone y ejecuta.",
+    "me": "Yo",
+    "agent": "Agente",
+    "prompt": "Cambia el logo del header de la tienda Trendy por la nueva versión",
     "lines": [
       {
+        "who": "agent",
+        "step": "Analiza",
         "kind": "info",
-        "text": "Leyendo el minicart y la mutación addToCart…"
+        "text": "Encuentra el header del tema VTEX IO y el bloque del logo"
       },
       {
+        "who": "agent",
+        "step": "Plan",
         "kind": "plan",
-        "text": "Plan: validar los datos que se envían al carrito antes de agregar"
+        "text": "Reemplazar el SVG, ajustar el tamaño en móvil y escritorio y mantener el texto alternativo"
       },
       {
+        "who": "agent",
+        "step": "Cambio",
         "kind": "edit",
-        "text": "Edita src/components/Minicart.tsx"
+        "text": "Edita store/blocks/header.jsonc y el CSS del header"
       },
       {
+        "who": "agent",
+        "step": "Prueba",
         "kind": "ok",
-        "text": "Pruebas unitarias en verde"
+        "text": "Playwright MCP: el logo se ve bien en móvil (375 px) y escritorio (1440 px)"
       },
       {
+        "who": "agent",
+        "step": "Auditoría",
         "kind": "ok",
-        "text": "Playwright MCP: revisado en móvil y escritorio"
+        "text": "Lighthouse: mide rendimiento, accesibilidad y SEO antes de publicar"
       },
       {
-        "kind": "ok",
-        "text": "Reviso el diff y abro el pull request"
-      },
-      {
-        "kind": "result",
-        "text": "Resultado real en Juan Valdez: +20 % conversiones"
+        "who": "me",
+        "step": "Revisión",
+        "kind": "review",
+        "text": "Reviso el cambio, lo apruebo y sale a producción"
       }
-    ]
+    ],
+    "done": "Tarea lista: probada, auditada y revisada por mí"
   },
   "workflow": {
     "title": "Cómo trabajo con IA",

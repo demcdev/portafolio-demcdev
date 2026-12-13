@@ -1,39 +1,46 @@
 import { useEffect, useRef, useState } from "react"
 import { useTranslation } from "react-i18next"
-import { Check, ChevronRight, FilePen, ListChecks, Loader, RotateCcw, TrendingUp, type LucideIcon } from "lucide-react"
+import {
+  Bot,
+  Check,
+  CircleCheckBig,
+  FilePen,
+  Gauge,
+  ListChecks,
+  RotateCcw,
+  Search,
+  User,
+  UserCheck,
+  type LucideIcon,
+} from "lucide-react"
 
-type Line = { kind: "info" | "plan" | "edit" | "ok" | "result"; text: string }
+type Kind = "info" | "plan" | "edit" | "ok" | "review"
+type Line = { who: "me" | "agent"; step: string; kind: Kind; text: string }
 
-const ICONS: Record<Line["kind"], LucideIcon> = {
-  info: Loader,
+const STEP_ICON: Record<Kind, LucideIcon> = {
+  info: Search,
   plan: ListChecks,
   edit: FilePen,
   ok: Check,
-  result: TrendingUp,
+  review: UserCheck,
 }
 
-const TONE: Record<Line["kind"], string> = {
-  info: "text-muted-foreground",
-  plan: "text-foreground",
-  edit: "text-sky-600 dark:text-sky-300",
-  ok: "text-brand-strong",
-  result: "text-brand-strong font-semibold",
-}
-
-const TYPE_MS = 28
-const LINE_MS = 520
+const TYPE_MS = 26
+const LINE_MS = 650
 
 const prefersReducedMotion = () =>
   typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches
 
 /**
- * Demonstration of an agent-assisted dev session. Every line stays in the DOM
- * (screen readers get the full session); animation only reveals them.
+ * Example agent-assisted task, written so a non-technical visitor can follow it:
+ * each step says who acts (me or the agent), what the step is, and what happened.
+ * Every line stays in the DOM for screen readers; animation only reveals them.
  */
 export function AgentTerminal() {
   const { t, i18n } = useTranslation()
   const prompt = t("terminal.prompt")
   const lines = t("terminal.lines", { returnObjects: true }) as Line[]
+  const total = lines.length + 1 // + final "done" row
 
   const [typed, setTyped] = useState(0)
   const [shown, setShown] = useState(0)
@@ -45,25 +52,40 @@ export function AgentTerminal() {
     timers.current = []
     if (prefersReducedMotion()) {
       setTyped(prompt.length)
-      setShown(lines.length)
+      setShown(total)
       return
     }
     setTyped(0)
     setShown(0)
-    const start = 400
+    const start = 500
     for (let i = 1; i <= prompt.length; i++) {
       timers.current.push(window.setTimeout(() => setTyped(i), start + i * TYPE_MS))
     }
-    const afterPrompt = start + prompt.length * TYPE_MS + 350
-    lines.forEach((_, i) => {
+    const afterPrompt = start + prompt.length * TYPE_MS + 400
+    for (let i = 0; i < total; i++) {
       timers.current.push(window.setTimeout(() => setShown(i + 1), afterPrompt + i * LINE_MS))
-    })
+    }
     return () => timers.current.forEach(clearTimeout)
     // re-run on language change or replay
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [run, i18n.resolvedLanguage])
 
-  const done = shown >= lines.length
+  const done = shown >= total
+  const progress = Math.min(shown, lines.length)
+
+  const Actor = ({ who }: { who: Line["who"] }) => {
+    const Icon = who === "me" ? User : Bot
+    return (
+      <span
+        className={`inline-flex items-center gap-1 rounded px-1.5 py-0.5 text-[0.65rem] font-semibold uppercase tracking-wide ${
+          who === "me" ? "bg-sky-500/15 text-sky-700 dark:text-sky-300" : "bg-brand/15 text-brand-strong"
+        }`}
+      >
+        <Icon className="w-3 h-3" aria-hidden="true" />
+        {who === "me" ? t("terminal.me") : t("terminal.agent")}
+      </span>
+    )
+  }
 
   return (
     <figure
@@ -78,39 +100,80 @@ export function AgentTerminal() {
         </span>
       </div>
 
-      {/* Session: fixed min-height so the reveal never shifts the layout */}
-      <div className="font-mono text-[0.8rem] md:text-sm leading-relaxed p-4 md:p-5 min-h-[19rem] md:min-h-[20rem]">
-        <p className="m-0 flex gap-2 text-foreground">
-          <ChevronRight className="w-4 h-4 mt-[0.2em] shrink-0 text-brand-strong" aria-hidden="true" />
-          <span>
+      <div className="p-4 md:p-5">
+        <figcaption className="text-xs md:text-sm text-muted-foreground mb-4">{t("terminal.intro")}</figcaption>
+
+        {/* Request */}
+        <div className="rounded-lg border border-border bg-background px-3 py-2.5">
+          <Actor who="me" />
+          <p className="m-0 mt-1.5 font-mono text-[0.8rem] md:text-sm text-foreground min-h-[2.6em]">
             <span className="sr-only">{prompt}</span>
             <span aria-hidden="true">
               {prompt.slice(0, typed)}
               {typed < prompt.length && <span className="caret ml-0.5" />}
             </span>
-          </span>
-        </p>
+          </p>
+        </div>
 
-        <ul className="mt-3 space-y-1.5 list-none p-0" aria-live="off">
+        {/* Steps: fixed layout, rows fade in, so the reveal never shifts the page */}
+        <ol className="relative list-none p-0 m-0 mt-4 space-y-2.5">
           {lines.map((line, i) => {
-            const Icon = ICONS[line.kind]
+            const Icon = STEP_ICON[line.kind]
             const visible = i < shown
             return (
               <li
                 key={i}
-                className={`flex gap-2 transition-[opacity,transform] duration-300 ease-out ${TONE[line.kind]} ${
+                className={`grid grid-cols-[1.75rem_1fr] gap-3 transition-[opacity,transform] duration-300 ease-out ${
                   visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-1"
-                } ${line.kind === "result" ? "mt-3 pt-3 border-t border-border" : ""}`}
+                }`}
               >
-                <Icon className="w-4 h-4 mt-[0.2em] shrink-0" aria-hidden="true" />
-                <span>{line.text}</span>
+                <span
+                  className={`mt-0.5 flex size-7 items-center justify-center rounded-full border ${
+                    line.who === "me"
+                      ? "border-sky-500/40 text-sky-700 dark:text-sky-300"
+                      : "border-brand/40 text-brand-strong"
+                  }`}
+                  aria-hidden="true"
+                >
+                  <Icon className="w-3.5 h-3.5" />
+                </span>
+                <div className="min-w-0">
+                  <div className="flex items-center gap-2">
+                    <span className="text-sm font-semibold">{line.step}</span>
+                    <Actor who={line.who} />
+                  </div>
+                  <p className="m-0 mt-0.5 text-[0.8rem] md:text-sm text-muted-foreground leading-snug">{line.text}</p>
+                </div>
               </li>
             )
           })}
-        </ul>
+        </ol>
+
+        {/* Outcome */}
+        <p
+          className={`m-0 mt-4 flex items-center gap-2 rounded-lg bg-brand/10 px-3 py-2.5 text-sm font-semibold text-brand-strong transition-opacity duration-300 ${
+            shown >= total ? "opacity-100" : "opacity-0"
+          }`}
+        >
+          <CircleCheckBig className="w-4 h-4 shrink-0" aria-hidden="true" />
+          {t("terminal.done")}
+        </p>
       </div>
 
-      <div className="flex justify-end border-t border-border px-3 py-1.5">
+      <div className="flex items-center justify-between gap-3 border-t border-border pl-4 pr-3 py-1.5">
+        {/* Progress: how far the example has run */}
+        <div className="flex items-center gap-2 text-xs text-muted-foreground" aria-hidden="true">
+          <Gauge className="w-3.5 h-3.5" />
+          <span className="tabular-nums">
+            {progress}/{lines.length}
+          </span>
+          <span className="h-1 w-20 rounded-full bg-muted overflow-hidden">
+            <span
+              className="block h-full bg-brand transition-[width] duration-500 ease-out"
+              style={{ width: `${(progress / lines.length) * 100}%` }}
+            />
+          </span>
+        </div>
         <button
           type="button"
           onClick={() => setRun((r) => r + 1)}

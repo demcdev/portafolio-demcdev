@@ -122,41 +122,53 @@
     "aiLabel": "My AI workflow"
   },
   "terminal": {
-    "title": "claude-code · vtex-store",
+    "title": "claude-code · trendy-store",
     "label": "Example session",
     "replay": "Replay",
-    "aria": "Example development session with Claude Code",
-    "prompt": "Fix the duplicated products with attachments in the minicart",
+    "aria": "Example session: changing the header logo on the Trendy store with Claude Code",
+    "intro": "How I work with an AI agent: I ask and review, the agent proposes and executes.",
+    "me": "Me",
+    "agent": "Agent",
+    "prompt": "Replace the header logo on the Trendy store with the new version",
     "lines": [
       {
+        "who": "agent",
+        "step": "Analyze",
         "kind": "info",
-        "text": "Reading the minicart and the addToCart mutation…"
+        "text": "Finds the VTEX IO theme header and the logo block"
       },
       {
+        "who": "agent",
+        "step": "Plan",
         "kind": "plan",
-        "text": "Plan: validate the data sent to the cart before adding"
+        "text": "Swap the SVG, adjust its size on mobile and desktop and keep the alt text"
       },
       {
+        "who": "agent",
+        "step": "Change",
         "kind": "edit",
-        "text": "Edit src/components/Minicart.tsx"
+        "text": "Edits store/blocks/header.jsonc and the header CSS"
       },
       {
+        "who": "agent",
+        "step": "Test",
         "kind": "ok",
-        "text": "Unit tests passing"
+        "text": "Playwright MCP: the logo looks right on mobile (375px) and desktop (1440px)"
       },
       {
+        "who": "agent",
+        "step": "Audit",
         "kind": "ok",
-        "text": "Playwright MCP: checked on mobile and desktop"
+        "text": "Lighthouse: measures performance, accessibility and SEO before release"
       },
       {
-        "kind": "ok",
-        "text": "I review the diff and open the pull request"
-      },
-      {
-        "kind": "result",
-        "text": "Real result at Juan Valdez: +20% conversions"
+        "who": "me",
+        "step": "Review",
+        "kind": "review",
+        "text": "I review the change, approve it and it goes live"
       }
-    ]
+    ],
+    "done": "Task done: tested, audited and reviewed by me"
   },
   "workflow": {
     "title": "How I work with AI",

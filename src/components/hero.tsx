@@ -14,13 +14,14 @@ export function Hero() {
       <div className="max-w-6xl mx-auto px-5 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-[1fr_minmax(0,34rem)] items-center gap-10 lg:gap-14">
           <div>
-            <div className="flex items-center gap-4 mb-6">
+            <div className="flex items-center gap-4 md:gap-5 mb-6">
               <img
-                src="/diegomora.webp"
+                src="/diegomora-avatar.webp"
                 alt="Diego Mora"
-                width={64}
-                height={64}
-                className="size-16 rounded-full object-cover object-top border-2 border-brand/50 bg-muted"
+                width={96}
+                height={96}
+                fetchPriority="high"
+                className="size-20 md:size-24 shrink-0 rounded-full object-cover ring-2 ring-brand/60 ring-offset-4 ring-offset-background"
               />
               <div>
                 <p className="m-0 text-lg md:text-xl font-semibold">{t("hero.greeting")}</p>
