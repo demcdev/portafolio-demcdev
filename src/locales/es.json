@@ -5,7 +5,12 @@
     "stack": "Tecnologías",
     "about": "Sobre mí",
     "contact": "Contacto",
-    "toggleMenu": "Alternar menú"
+    "toggleMenu": "Alternar menú",
+    "workflow": "Flujo IA",
+    "search": "Buscar o ir a…",
+    "themeToDark": "Activar modo oscuro",
+    "themeToLight": "Activar modo claro",
+    "openPalette": "Abrir paleta de comandos"
   },
   "hero": {
     "hello": "Hola",
@@ -13,7 +18,9 @@
     "role": "Frontend Developer",
     "tagline": "Mid-level · React · TypeScript · eCommerce en VTEX IO y Shopify",
     "myResume": "Mi currículum",
-    "ai": "Uso IA a diario: Claude Code, Cursor, agentes, MCP, skills y plugins"
+    "ai": "Uso IA a diario con:",
+    "greeting": "Hola, soy Diego Mora",
+    "available": "Disponible para roles remotos"
   },
   "about": {
     "title": "Sobre mí",
@@ -97,11 +104,8 @@
     }
   },
   "stack": {
-    "toolkit": "Stack",
     "title": "Tecnologías",
     "subtitle": "Las herramientas con las que trabajo a diario en frontend y eCommerce, y las que uso en backend mientras aprendo.",
-    "aiTitle": "IA en mi día a día",
-    "aiSubtitle": "Herramientas que uso a diario para desarrollar, documentar, probar y revisar código.",
     "ai": {
       "claudeCode": "Claude Code",
       "cursor": "Cursor",
@@ -116,5 +120,162 @@
     "email": "Email",
     "resume": "Currículum",
     "aiLabel": "Mi flujo con IA"
+  },
+  "terminal": {
+    "title": "claude-code · tienda-vtex",
+    "label": "Sesión de ejemplo",
+    "replay": "Repetir",
+    "aria": "Sesión de ejemplo de desarrollo con Claude Code",
+    "prompt": "Corrige la duplicación de productos con attachments en el minicart",
+    "lines": [
+      {
+        "kind": "info",
+        "text": "Leyendo el minicart y la mutación addToCart…"
+      },
+      {
+        "kind": "plan",
+        "text": "Plan: validar los datos que se envían al carrito antes de agregar"
+      },
+      {
+        "kind": "edit",
+        "text": "Edita src/components/Minicart.tsx"
+      },
+      {
+        "kind": "ok",
+        "text": "Pruebas unitarias en verde"
+      },
+      {
+        "kind": "ok",
+        "text": "Playwright MCP: revisado en móvil y escritorio"
+      },
+      {
+        "kind": "ok",
+        "text": "Reviso el diff y abro el pull request"
+      },
+      {
+        "kind": "result",
+        "text": "Resultado real en Juan Valdez: +20 % conversiones"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "Cómo trabajo con IA",
+    "subtitle": "La IA acelera cada paso; las decisiones y la revisión final son mías.",
+    "tablist": "Pasos del flujo de trabajo",
+    "toolsLabel": "Herramientas",
+    "steps": [
+      {
+        "title": "Requerimiento",
+        "text": "Entiendo el problema con negocio o diseño y lo convierto en criterios de aceptación claros.",
+        "command": "criterio: el usuario ajusta cantidades sin duplicar productos",
+        "tools": [
+          "Scrum"
+        ]
+      },
+      {
+        "title": "Plan con agente",
+        "text": "Le pido a Claude Code un plan sobre el código real: archivos afectados, riesgos y pasos. Lo ajusto antes de escribir una línea.",
+        "command": "claude \"planea el fix del minicart\"",
+        "tools": [
+          "Claude Code",
+          "Agentes de IA"
+        ]
+      },
+      {
+        "title": "Implementación",
+        "text": "Desarrollo y refactorizo con Claude Code y Cursor. Las skills y plugins aplican las convenciones del proyecto.",
+        "command": "edita Minicart.tsx · addToCart.ts",
+        "tools": [
+          "Claude Code",
+          "Cursor",
+          "Skills y plugins"
+        ]
+      },
+      {
+        "title": "Pruebas",
+        "text": "Genero pruebas y verifico la interfaz en el navegador con servidores MCP como Playwright, en móvil y escritorio.",
+        "command": "playwright: móvil 375 px · escritorio 1440 px",
+        "tools": [
+          "Servidores MCP",
+          "Playwright"
+        ]
+      },
+      {
+        "title": "Revisión",
+        "text": "Reviso cada cambio antes de integrarlo: el diff, la accesibilidad y el rendimiento en Lighthouse.",
+        "command": "git diff · lighthouse",
+        "tools": [
+          "Git",
+          "Lighthouse"
+        ]
+      },
+      {
+        "title": "Producción",
+        "text": "Integro, despliego y mido el resultado en la tienda.",
+        "command": "git push · deploy",
+        "tools": [
+          "Git",
+          "VTEX IO",
+          "Shopify"
+        ]
+      }
+    ]
+  },
+  "stackGroups": {
+    "frontend": "Frontend",
+    "ecommerce": "eCommerce",
+    "ai": "IA en mi día a día",
+    "backend": "Backend · aprendiendo"
+  },
+  "projectsUi": {
+    "filters": {
+      "all": "Todos",
+      "vtex": "VTEX IO",
+      "shopify": "Shopify",
+      "banking": "Banca",
+      "personal": "Personales"
+    },
+    "filterLabel": "Filtrar proyectos",
+    "details": "Ver detalles",
+    "close": "Cerrar",
+    "type": "Tipo",
+    "typeProduction": "Tienda en producción",
+    "typeBanking": "Banca digital",
+    "typePersonal": "Proyecto personal",
+    "contribution": "Mi aporte",
+    "result": "Resultado",
+    "stack": "Stack",
+    "count": "{{count}} proyectos"
+  },
+  "projectDetails": {
+    "juanValdez": "Corregí la duplicación de productos con attachments en el minicart validando los datos enviados al carrito. Los usuarios pudieron ajustar cantidades sin errores.",
+    "uniandes": "Reestructuré el HTML semántico, optimicé metaetiquetas y URLs y apliqué carga eficiente de recursos. Las mejoras se reflejaron en rendimiento, accesibilidad y SEO en Lighthouse.",
+    "bancolombia": "Desarrollé componentes reutilizables con Angular, TypeScript, Sass y HTML para el Portal Personas, lo que hizo el frontend más fácil de escalar y mantener.",
+    "roomi": "Adapté el tema de Shopify con Liquid e implementé mejoras de experiencia de usuario.",
+    "citasGo": "SaaS de reservas para negocios: app móvil en Expo y panel de administración en Next.js, con Supabase como backend.",
+    "mercadoLibre": "Clon de la interfaz de Mercado Libre para practicar React, TypeScript y Tailwind."
+  },
+  "projectResults": {
+    "juanValdez": "+20 % conversiones",
+    "uniandes": "+40 % velocidad de carga"
+  },
+  "experienceUi": {
+    "expand": "Ver detalle",
+    "collapse": "Ocultar detalle"
+  },
+  "palette": {
+    "title": "Paleta de comandos",
+    "placeholder": "Escribe un comando o una sección…",
+    "empty": "No hay resultados",
+    "groupNav": "Ir a",
+    "groupActions": "Acciones",
+    "hint": "↑↓ para moverte · Enter para abrir · Esc para cerrar",
+    "downloadCv": "Descargar currículum",
+    "email": "Enviar email",
+    "linkedin": "Abrir LinkedIn",
+    "github": "Abrir GitHub",
+    "theme": "Cambiar tema claro/oscuro",
+    "language": "Switch to English",
+    "top": "Inicio"
   }
 }

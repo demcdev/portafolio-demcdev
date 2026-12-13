@@ -48,6 +48,7 @@
   --brand: #2ec766;
   --brand-strong: #157a3c;
   --tag: #192f5a;
+  --on-brand: #ffffff;
   --sidebar: oklch(0.985 0 0);
   --sidebar-foreground: oklch(0.145 0 0);
   --sidebar-primary: oklch(0.205 0 0);
@@ -66,48 +67,42 @@
 }
 
 .dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.145 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.145 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.985 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
+  color-scheme: dark;
+  /* Editor-like neutrals, tinted toward the brand green */
+  --background: oklch(0.17 0.008 165);
+  --foreground: oklch(0.96 0.005 165);
+  --card: oklch(0.205 0.009 165);
+  --card-foreground: oklch(0.96 0.005 165);
+  --popover: oklch(0.215 0.01 165);
+  --popover-foreground: oklch(0.96 0.005 165);
+  --primary: oklch(0.96 0.005 165);
+  --primary-foreground: oklch(0.2 0.01 165);
+  --secondary: oklch(0.25 0.01 165);
+  --secondary-foreground: oklch(0.96 0.005 165);
+  --muted: oklch(0.235 0.01 165);
+  --muted-foreground: oklch(0.76 0.012 165);
+  --accent: oklch(0.26 0.012 165);
+  --accent-foreground: oklch(0.96 0.005 165);
   --destructive: oklch(0.396 0.141 25.723);
   --destructive-foreground: oklch(0.637 0.237 25.331);
-  --border: oklch(0.269 0 0);
-  --input: oklch(0.269 0 0);
-  --ring: oklch(0.439 0 0);
-  --chart-1: oklch(0.488 0.243 264.376);
-  --chart-2: oklch(0.696 0.17 162.48);
-  --chart-3: oklch(0.769 0.188 70.08);
-  --chart-4: oklch(0.627 0.265 303.9);
-  --chart-5: oklch(0.645 0.246 16.439);
-  --sidebar: oklch(0.205 0 0);
-  --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.269 0 0);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(0.269 0 0);
-  --sidebar-ring: oklch(0.439 0 0);
+  --border: oklch(0.31 0.012 165);
+  --input: oklch(0.31 0.012 165);
+  --ring: oklch(0.55 0.1 155);
+  --brand: #2ec766;
+  --brand-strong: #5ee08f;
+  --on-brand: #0c1f14;
+  --tag: #1d3a2a;
 }
 
 @theme inline {
   --font-sans: 'Figtree', system-ui, sans-serif;
   --font-display: 'Bricolage Grotesque', 'Figtree', system-ui, sans-serif;
-  --font-mono: ui-monospace, 'SFMono-Regular', Consolas, monospace;
+  --font-mono: ui-monospace, 'Cascadia Code', 'SFMono-Regular', Menlo, Consolas, monospace;
 
   --color-brand: var(--brand);
   --color-brand-strong: var(--brand-strong);
   --color-tag: var(--tag);
+  --color-on-brand: var(--on-brand);
 
   --text-xs: var(--text-xs);
   --text-sm: var(--text-sm);
@@ -187,9 +182,12 @@
   ::selection { background: color-mix(in oklab, var(--brand) 30%, transparent); }
   :focus-visible { outline: 2px solid var(--brand-strong); outline-offset: 3px; }
 
-  code, pre {
-    @apply font-mono text-sm bg-muted p-1 rounded;
-  }
+  code, pre { @apply font-mono; }
+
+  html { color-scheme: light; }
+  html.dark { color-scheme: dark; }
+  * { scrollbar-color: color-mix(in oklab, var(--foreground) 25%, transparent) transparent; }
+  dialog::backdrop { background: color-mix(in oklab, oklch(0.1 0.01 165) 60%, transparent); backdrop-filter: blur(2px); }
 }
 
 /* --- Mobile First & Responsive Adjustments --- */
@@ -291,6 +289,16 @@
     transform: translateX(0);
   }
 }
+
+/* Terminal caret */
+@keyframes caretBlink { 50% { opacity: 0; } }
+.caret { display: inline-block; width: 0.55ch; height: 1.1em; vertical-align: -0.18em; background: var(--brand); animation: caretBlink 1s steps(1) infinite; }
+
+/* Drawer / palette entrance */
+@keyframes drawerIn { from { transform: translateX(24px); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes paletteIn { from { transform: translateY(-8px) scale(0.98); opacity: 0; } to { transform: none; opacity: 1; } }
+.animate-drawer-in { animation: drawerIn 320ms cubic-bezier(0.16, 1, 0.3, 1); }
+.animate-palette-in { animation: paletteIn 200ms cubic-bezier(0.16, 1, 0.3, 1); }
 
 @media (prefers-reduced-motion: reduce) {
   *, ::before, ::after {

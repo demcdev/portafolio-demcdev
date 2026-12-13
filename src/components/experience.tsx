@@ -1,8 +1,10 @@
-import { Code2 } from "lucide-react"
+import { useState } from "react"
+import { ChevronDown } from "lucide-react"
 import { useTranslation } from "react-i18next"
 
 export function Experience() {
   const { t } = useTranslation()
+  const [openIdx, setOpenIdx] = useState<Set<number>>(() => new Set([0]))
 
   const experiences = t("experience.items", { returnObjects: true }) as Array<{
     title: string
@@ -11,44 +13,69 @@ export function Experience() {
     description: string
   }>
 
+  const toggle = (i: number) =>
+    setOpenIdx((prev) => {
+      const next = new Set(prev)
+      if (next.has(i)) next.delete(i)
+      else next.add(i)
+      return next
+    })
+
   return (
-    <section id="experience" className="py-8 md:py-16 bg-muted/30">
+    <section id="experience" className="py-12 md:py-24 border-b border-border">
       <div className="max-w-6xl mx-auto px-5 sm:px-6 lg:px-8">
-        <div className="mb-10">
-          <h2 className="section-title mb-4">
-            {t("experience.title")}
-          </h2>
-          <div className="w-12 h-0.5 bg-brand" />
-        </div>
+        <h2 className="section-title mb-10 md:mb-14">{t("experience.title")}</h2>
 
-        <div className="space-y-10">
-          {experiences.map((exp, index) => (
-            <div key={index} className="relative reveal">
-              <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
-                <div className="flex items-start gap-4">
-                  <div className="w-10 h-10 rounded-lg bg-background border border-border flex items-center justify-center flex-shrink-0">
-                    <Code2 className="w-5 h-5 text-brand-strong" />
-                  </div>
-                  <div>
-                    <h3 className="text-lg md:text-xl font-semibold text-brand-strong leading-tight">
+        <ol className="relative list-none p-0 m-0 border-l border-border ml-2 md:ml-3">
+          {experiences.map((exp, index) => {
+            const isOpen = openIdx.has(index)
+            const current = index === 0
+            return (
+              <li key={index} className="relative pl-6 md:pl-10 pb-8 last:pb-0">
+                <span
+                  aria-hidden="true"
+                  className={`absolute -left-[7px] top-4 size-3.5 rounded-full border-2 ${
+                    current ? "border-brand bg-brand" : "border-border bg-background"
+                  }`}
+                />
+                <button
+                  type="button"
+                  aria-expanded={isOpen}
+                  aria-controls={`exp-${index}`}
+                  onClick={() => toggle(index)}
+                  className="group w-full text-left flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 sm:gap-6 rounded-lg py-2 min-h-11"
+                >
+                  <span>
+                    <span className="block font-display text-lg md:text-xl font-bold leading-snug group-hover:text-brand-strong transition-colors">
                       {exp.title}
-                    </h3>
-                    <p className="text-muted-foreground text-sm mt-1">{exp.company}</p>
+                    </span>
+                    <span className="block text-sm text-muted-foreground mt-1">{exp.company}</span>
+                  </span>
+                  <span className="flex items-center gap-3 shrink-0">
+                    <span className="text-xs font-semibold text-muted-foreground tabular-nums">{exp.period}</span>
+                    <ChevronDown
+                      className={`w-5 h-5 text-muted-foreground transition-transform duration-300 ${isOpen ? "rotate-180" : ""}`}
+                      aria-hidden="true"
+                    />
+                    <span className="sr-only">{isOpen ? t("experienceUi.collapse") : t("experienceUi.expand")}</span>
+                  </span>
+                </button>
+
+                <div
+                  id={`exp-${index}`}
+                  className={`grid transition-[grid-template-rows] duration-300 ease-out ${isOpen ? "grid-rows-[1fr]" : "grid-rows-[0fr]"}`}
+                  inert={!isOpen}
+                >
+                  <div className="overflow-hidden">
+                    <div className="pt-3">
+                      <ExperienceBody text={exp.description} />
+                    </div>
                   </div>
                 </div>
-                <div className="sm:text-right">
-                  <span className="text-xs text-muted-foreground border border-border px-3 py-1 rounded-full inline-block">
-                    {exp.period}
-                  </span>
-                </div>
-              </div>
-
-              <div className="mt-4 ml-0 sm:ml-14">
-                <ExperienceBody text={exp.description} />
-              </div>
-            </div>
-          ))}
-        </div>
+              </li>
+            )
+          })}
+        </ol>
       </div>
     </section>
   )

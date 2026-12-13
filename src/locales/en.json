@@ -5,7 +5,12 @@
     "stack": "Stack",
     "about": "About",
     "contact": "Contact",
-    "toggleMenu": "Toggle menu"
+    "toggleMenu": "Toggle menu",
+    "workflow": "AI workflow",
+    "search": "Search or jump to…",
+    "themeToDark": "Switch to dark mode",
+    "themeToLight": "Switch to light mode",
+    "openPalette": "Open command palette"
   },
   "hero": {
     "hello": "Hello",
@@ -13,7 +18,9 @@
     "role": "Frontend Developer",
     "tagline": "Mid-level · React · TypeScript · eCommerce on VTEX IO & Shopify",
     "myResume": "My resume",
-    "ai": "I use AI daily: Claude Code, Cursor, agents, MCP, skills and plugins"
+    "ai": "I use AI daily with:",
+    "greeting": "Hi, I'm Diego Mora",
+    "available": "Open to remote roles"
   },
   "about": {
     "title": "About me",
@@ -97,11 +104,8 @@
     }
   },
   "stack": {
-    "toolkit": "Stack",
     "title": "Technologies",
     "subtitle": "The tools I use every day in frontend and eCommerce, plus the backend tools I'm learning.",
-    "aiTitle": "AI in my daily work",
-    "aiSubtitle": "Tools I use every day to build, document, test and review code.",
     "ai": {
       "claudeCode": "Claude Code",
       "cursor": "Cursor",
@@ -116,5 +120,162 @@
     "email": "Email",
     "resume": "Resume",
     "aiLabel": "My AI workflow"
+  },
+  "terminal": {
+    "title": "claude-code · vtex-store",
+    "label": "Example session",
+    "replay": "Replay",
+    "aria": "Example development session with Claude Code",
+    "prompt": "Fix the duplicated products with attachments in the minicart",
+    "lines": [
+      {
+        "kind": "info",
+        "text": "Reading the minicart and the addToCart mutation…"
+      },
+      {
+        "kind": "plan",
+        "text": "Plan: validate the data sent to the cart before adding"
+      },
+      {
+        "kind": "edit",
+        "text": "Edit src/components/Minicart.tsx"
+      },
+      {
+        "kind": "ok",
+        "text": "Unit tests passing"
+      },
+      {
+        "kind": "ok",
+        "text": "Playwright MCP: checked on mobile and desktop"
+      },
+      {
+        "kind": "ok",
+        "text": "I review the diff and open the pull request"
+      },
+      {
+        "kind": "result",
+        "text": "Real result at Juan Valdez: +20% conversions"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "How I work with AI",
+    "subtitle": "AI speeds up every step; the decisions and the final review are mine.",
+    "tablist": "Workflow steps",
+    "toolsLabel": "Tools",
+    "steps": [
+      {
+        "title": "Requirement",
+        "text": "I understand the problem with business or design and turn it into clear acceptance criteria.",
+        "command": "criteria: users change quantities without duplicated products",
+        "tools": [
+          "Scrum"
+        ]
+      },
+      {
+        "title": "Plan with an agent",
+        "text": "I ask Claude Code for a plan on the real codebase: affected files, risks and steps. I adjust it before writing a line.",
+        "command": "claude \"plan the minicart fix\"",
+        "tools": [
+          "Claude Code",
+          "AI agents"
+        ]
+      },
+      {
+        "title": "Implementation",
+        "text": "I build and refactor with Claude Code and Cursor. Skills and plugins apply the project conventions.",
+        "command": "edit Minicart.tsx · addToCart.ts",
+        "tools": [
+          "Claude Code",
+          "Cursor",
+          "Skills & plugins"
+        ]
+      },
+      {
+        "title": "Testing",
+        "text": "I generate tests and check the UI in the browser with MCP servers such as Playwright, on mobile and desktop.",
+        "command": "playwright: mobile 375px · desktop 1440px",
+        "tools": [
+          "MCP servers",
+          "Playwright"
+        ]
+      },
+      {
+        "title": "Review",
+        "text": "I review every change before merging: the diff, accessibility and performance in Lighthouse.",
+        "command": "git diff · lighthouse",
+        "tools": [
+          "Git",
+          "Lighthouse"
+        ]
+      },
+      {
+        "title": "Production",
+        "text": "I merge, deploy and measure the result in the store.",
+        "command": "git push · deploy",
+        "tools": [
+          "Git",
+          "VTEX IO",
+          "Shopify"
+        ]
+      }
+    ]
+  },
+  "stackGroups": {
+    "frontend": "Frontend",
+    "ecommerce": "eCommerce",
+    "ai": "AI in my daily work",
+    "backend": "Backend · learning"
+  },
+  "projectsUi": {
+    "filters": {
+      "all": "All",
+      "vtex": "VTEX IO",
+      "shopify": "Shopify",
+      "banking": "Banking",
+      "personal": "Personal"
+    },
+    "filterLabel": "Filter projects",
+    "details": "View details",
+    "close": "Close",
+    "type": "Type",
+    "typeProduction": "Live store",
+    "typeBanking": "Digital banking",
+    "typePersonal": "Personal project",
+    "contribution": "What I did",
+    "result": "Result",
+    "stack": "Stack",
+    "count": "{{count}} projects"
+  },
+  "projectDetails": {
+    "juanValdez": "I fixed duplicated products with attachments in the minicart by validating the data sent to the cart. Users could change quantities without errors.",
+    "uniandes": "I restructured the semantic HTML, optimized meta tags and URLs and applied efficient resource loading. The gains showed in Lighthouse performance, accessibility and SEO.",
+    "bancolombia": "I built reusable components with Angular, TypeScript, Sass and HTML for the Personas portal, making the frontend easier to scale and maintain.",
+    "roomi": "I adapted the Shopify theme with Liquid and shipped UX improvements.",
+    "citasGo": "Booking SaaS for businesses: an Expo mobile app and a Next.js admin dashboard, with Supabase as the backend.",
+    "mercadoLibre": "A Mercado Libre UI clone to practice React, TypeScript and Tailwind."
+  },
+  "projectResults": {
+    "juanValdez": "+20% conversions",
+    "uniandes": "+40% load speed"
+  },
+  "experienceUi": {
+    "expand": "Show details",
+    "collapse": "Hide details"
+  },
+  "palette": {
+    "title": "Command palette",
+    "placeholder": "Type a command or a section…",
+    "empty": "No results",
+    "groupNav": "Go to",
+    "groupActions": "Actions",
+    "hint": "↑↓ to move · Enter to open · Esc to close",
+    "downloadCv": "Download resume",
+    "email": "Send email",
+    "linkedin": "Open LinkedIn",
+    "github": "Open GitHub",
+    "theme": "Toggle light/dark theme",
+    "language": "Cambiar a Español",
+    "top": "Home"
   }
 }

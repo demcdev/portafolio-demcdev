@@ -5,6 +5,8 @@ import { TechStack } from './components/tech-stack'
 import { Projects } from './components/projects'
 import { Footer } from './components/footer'
 import { About } from './components/about'
+import { AiWorkflow } from './components/ai-workflow'
+import { CommandPalette } from './components/command-palette'
 import { useScrollReveal } from './hooks/useScrollReveal'
 
 function App() {
@@ -16,11 +18,13 @@ function App() {
       <main className="pt-16">
         <Hero />
         <About />
+        <AiWorkflow />
         <TechStack />
         <Projects />
         <Experience />
       </main>
       <Footer />
+      <CommandPalette />
     </>
   )
 }
