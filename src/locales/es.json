@@ -157,9 +157,22 @@
       },
       {
         "who": "agent",
+        "step": "Calidad",
+        "kind": "quality",
+        "text": "Pruebas y análisis con Sonar: bugs, vulnerabilidades, código repetido y cobertura"
+      },
+      {
+        "who": "agent",
         "step": "Auditoría",
         "kind": "ok",
         "text": "Lighthouse: mide rendimiento, accesibilidad y SEO antes de publicar"
+      },
+      {
+        "who": "agent",
+        "actor": "Agente de docs",
+        "step": "Documentación",
+        "kind": "docs",
+        "text": "Documenta el cambio: qué se modificó, por qué y cómo probarlo"
       },
       {
         "who": "me",
@@ -168,7 +181,7 @@
         "text": "Reviso el cambio, lo apruebo y sale a producción"
       }
     ],
-    "done": "Tarea lista: probada, auditada y revisada por mí"
+    "done": "Tarea lista: probada, auditada, documentada y revisada por mí"
   },
   "workflow": {
     "title": "Cómo trabajo con IA",
@@ -205,16 +218,17 @@
       },
       {
         "title": "Pruebas",
-        "text": "Genero pruebas y verifico la interfaz en el navegador con servidores MCP como Playwright, en móvil y escritorio.",
+        "text": "Genero pruebas, analizo la calidad y la cobertura con Sonar y verifico la interfaz en el navegador con servidores MCP como Playwright, en móvil y escritorio.",
         "command": "playwright: móvil 375 px · escritorio 1440 px",
         "tools": [
           "Servidores MCP",
-          "Playwright"
+          "Playwright",
+          "Sonar"
         ]
       },
       {
         "title": "Revisión",
-        "text": "Reviso cada cambio antes de integrarlo: el diff, la accesibilidad y el rendimiento en Lighthouse.",
+        "text": "Un agente documenta el cambio. Yo reviso cada cambio antes de integrarlo: el diff, la documentación, la accesibilidad y el rendimiento en Lighthouse.",
         "command": "git diff · lighthouse",
         "tools": [
           "Git",

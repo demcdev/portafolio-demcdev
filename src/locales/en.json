@@ -157,9 +157,22 @@
       },
       {
         "who": "agent",
+        "step": "Quality",
+        "kind": "quality",
+        "text": "Tests and Sonar analysis: bugs, vulnerabilities, duplicated code and coverage"
+      },
+      {
+        "who": "agent",
         "step": "Audit",
         "kind": "ok",
         "text": "Lighthouse: measures performance, accessibility and SEO before release"
+      },
+      {
+        "who": "agent",
+        "actor": "Docs agent",
+        "step": "Documentation",
+        "kind": "docs",
+        "text": "Documents the change: what was modified, why and how to test it"
       },
       {
         "who": "me",
@@ -168,7 +181,7 @@
         "text": "I review the change, approve it and it goes live"
       }
     ],
-    "done": "Task done: tested, audited and reviewed by me"
+    "done": "Task done: tested, audited, documented and reviewed by me"
   },
   "workflow": {
     "title": "How I work with AI",
@@ -205,16 +218,17 @@
       },
       {
         "title": "Testing",
-        "text": "I generate tests and check the UI in the browser with MCP servers such as Playwright, on mobile and desktop.",
+        "text": "I generate tests, analyze quality and coverage with Sonar and check the interface in the browser with MCP servers like Playwright, on mobile and desktop.",
         "command": "playwright: mobile 375px · desktop 1440px",
         "tools": [
           "MCP servers",
-          "Playwright"
+          "Playwright",
+          "Sonar"
         ]
       },
       {
         "title": "Review",
-        "text": "I review every change before merging: the diff, accessibility and performance in Lighthouse.",
+        "text": "An agent documents the change. I review every change before merging it: the diff, the docs, accessibility and performance in Lighthouse.",
         "command": "git diff · lighthouse",
         "tools": [
           "Git",

@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react"
 import { useTranslation } from "react-i18next"
 import {
+  BookOpen,
   Bot,
   Check,
   CircleCheckBig,
@@ -9,24 +10,27 @@ import {
   ListChecks,
   RotateCcw,
   Search,
+  ShieldCheck,
   User,
   UserCheck,
   type LucideIcon,
 } from "lucide-react"
 
-type Kind = "info" | "plan" | "edit" | "ok" | "review"
-type Line = { who: "me" | "agent"; step: string; kind: Kind; text: string }
+type Kind = "info" | "plan" | "edit" | "ok" | "quality" | "docs" | "review"
+type Line = { who: "me" | "agent"; step: string; kind: Kind; text: string; actor?: string }
 
 const STEP_ICON: Record<Kind, LucideIcon> = {
   info: Search,
   plan: ListChecks,
   edit: FilePen,
   ok: Check,
+  quality: ShieldCheck,
+  docs: BookOpen,
   review: UserCheck,
 }
 
 const TYPE_MS = 26
-const LINE_MS = 650
+const LINE_MS = 550
 
 const prefersReducedMotion = () =>
   typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches
@@ -73,7 +77,7 @@ export function AgentTerminal() {
   const done = shown >= total
   const progress = Math.min(shown, lines.length)
 
-  const Actor = ({ who }: { who: Line["who"] }) => {
+  const Actor = ({ who, label }: { who: Line["who"]; label?: string }) => {
     const Icon = who === "me" ? User : Bot
     return (
       <span
@@ -82,7 +86,7 @@ export function AgentTerminal() {
         }`}
       >
         <Icon className="w-3 h-3" aria-hidden="true" />
-        {who === "me" ? t("terminal.me") : t("terminal.agent")}
+        {label ?? (who === "me" ? t("terminal.me") : t("terminal.agent"))}
       </span>
     )
   }
@@ -140,7 +144,7 @@ export function AgentTerminal() {
                 <div className="min-w-0">
                   <div className="flex items-center gap-2">
                     <span className="text-sm font-semibold">{line.step}</span>
-                    <Actor who={line.who} />
+                    <Actor who={line.who} label={line.actor} />
                   </div>
                   <p className="m-0 mt-0.5 text-[0.8rem] md:text-sm text-muted-foreground leading-snug">{line.text}</p>
                 </div>
