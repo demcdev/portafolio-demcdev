@@ -32,9 +32,18 @@
       }
     ],
     "stats": [
-      { "value": "6+", "label": "Años en desarrollo frontend" },
-      { "value": "+40%", "label": "Velocidad de carga en tiendas VTEX" },
-      { "value": "+20%", "label": "Conversiones en la tienda de Juan Valdez" }
+      {
+        "value": "6+",
+        "label": "Años en desarrollo frontend"
+      },
+      {
+        "value": "+40%",
+        "label": "Velocidad de carga en tiendas VTEX"
+      },
+      {
+        "value": "+20%",
+        "label": "Conversiones en la tienda de Juan Valdez"
+      }
     ]
   },
   "experience": {
@@ -44,25 +53,25 @@
         "title": "Mid-Level Frontend Developer – React, TypeScript, VTEX IO",
         "company": "Tita Media · Remoto",
         "period": "Enero 2023 - Actualidad",
-        "description": "Desarrollo tiendas eCommerce en VTEX IO y Shopify para marcas de distintos sectores, desde los requerimientos hasta las pruebas y la salida a producción, en equipos Scrum multidisciplinarios.\n\n● Aumenté un 40 % la velocidad de carga de tiendas VTEX como Enrutalo, Bsoul y Uniandes optimizando la estructura semántica, las metaetiquetas, las URLs y la carga de recursos, con mejoras en rendimiento, accesibilidad y SEO medidas en Lighthouse.\n● Subí un 20 % las conversiones de la tienda de Juan Valdez al resolver la duplicación de productos con attachments en el minicart, validando los datos enviados al carrito.\n● Desarrollé módulos desde cero y personalicé componentes nativos de VTEX IO con React, TypeScript y GraphQL.\n● Adapté temas de Shopify con Liquid e implementé mejoras funcionales de experiencia de usuario.\n● Trabajo con Claude Code y Cursor, apoyándome en agentes de IA para desarrollar funcionalidades, documentar, generar pruebas y refactorizar componentes, revisando cada cambio antes de integrarlo."
+        "description": "Agencia de eCommerce y Paid Media. Desarrollo y mantengo tiendas en VTEX IO y Shopify para marcas como Juan Valdez, Keralty, Trendy, Mario Hernández, Mattelsa y Uniandes, entre otras. Hoy integro la inteligencia artificial en mi flujo de trabajo para entregar más rápido, con más calidad y aportar más valor a cada marca.\n\n● Rendimiento y SEO: aumenté un 40 % la velocidad de carga de tiendas VTEX como Enrutalo, Bsoul y Uniandes. Reestructuré el HTML semántico, optimicé metaetiquetas y URLs y apliqué carga eficiente de recursos; las mejoras se reflejaron en rendimiento, accesibilidad y SEO en Lighthouse.\n● Conversión: en la tienda de Juan Valdez corregí la duplicación de productos con attachments en el minicart validando los datos enviados al carrito. Los usuarios pudieron ajustar cantidades sin errores y las conversiones subieron un 20 %.\n● Desarrollo en VTEX IO: creo módulos desde cero y extiendo componentes nativos con React, TypeScript y GraphQL.\n● Shopify: adapto temas con Liquid e implemento mejoras de experiencia de usuario.\n● Ciclo completo: participo desde el levantamiento de requerimientos hasta las pruebas y la salida a producción.\n● Desarrollo asistido por IA: uso Claude Code y Cursor con agentes para desarrollar funcionalidades, documentar, generar pruebas y refactorizar, revisando cada cambio antes de integrarlo.\n● Ideación con IA: la uso para explorar ideas y proponer mejoras de experiencia que aportan valor al usuario y a la marca.\n\nStack: React · TypeScript · GraphQL · VTEX IO · Shopify · Liquid · Sass · Git · Scrum\nIA: Claude Code · Cursor · Agentes de IA · MCP"
       },
       {
         "title": "Desarrollador Frontend – Angular, TypeScript",
         "company": "PRAGMA · Remoto",
         "period": "Octubre 2021 - Septiembre 2022",
-        "description": "Frontend de banca digital para clientes de Colombia y República Dominicana.\n\n● Desarrollé componentes reutilizables con Angular, TypeScript, Sass y HTML para el portal de personas de Bancolombia, lo que hizo el frontend más fácil de escalar.\n● Implementé pruebas unitarias con Jasmine y Karma en la banca digital del Banco BHD y aumenté la cobertura y la estabilidad del frontend."
+        "description": "Consultora de software. Trabajé en el frontend de banca digital para Bancolombia (Colombia) y Banco BHD (República Dominicana).\n\n● Bancolombia – Portal Personas: desarrollé componentes reutilizables con Angular, TypeScript, Sass y HTML, lo que hizo el frontend del portal más fácil de escalar y mantener.\n● Banco BHD: implementé pruebas unitarias con Jasmine y Karma y aumenté la cobertura y la estabilidad del frontend de la banca digital.\n● Trabajo en equipo: gestioné tareas y código con Azure DevOps y Git dentro de equipos ágiles.\n\nStack: Angular · TypeScript · Sass · HTML · Jasmine · Karma · Azure DevOps · Git"
       },
       {
         "title": "Desarrollador Frontend – SAPUI5 / SAP Fiori",
         "company": "Newsol Consulting · Remoto",
         "period": "Febrero 2021 - Octubre 2021",
-        "description": "● Desarrollé aplicaciones empresariales con SAP Fiori y SAPUI5 usando JavaScript, HTML, CSS y jQuery en SAP Business Application Studio sobre Cloud Foundry, mejorando la experiencia de usuario."
+        "description": "Consultora SAP. Desarrollé aplicaciones empresariales SAP Fiori para los clientes de la consultora.\n\n● Aplicaciones SAP Fiori: construí interfaces con SAPUI5, JavaScript, HTML, CSS y jQuery que mejoraron la experiencia de usuario en procesos empresariales.\n● Integración: consumí servicios OData para mostrar y actualizar datos de SAP.\n● Entorno cloud: desarrollé y desplegué en SAP Business Application Studio sobre SAP BTP (Cloud Foundry), con control de versiones en GitHub.\n\nStack: SAPUI5 · SAP Fiori · JavaScript · jQuery · OData · SAP BTP · GitHub"
       },
       {
         "title": "Desarrollador Frontend – Angular",
         "company": "IAS Software · Medellín",
         "period": "Enero 2019 - Mayo 2019",
-        "description": "● Construí interfaces adaptables para el sistema frontend de Bancolombia con Angular 7, Angular Material y Bootstrap.\n● Trabajé con Git y metodologías ágiles dentro de un equipo de desarrollo."
+        "description": "Desarrollé interfaces para el sistema frontend de Bancolombia.\n\n● Interfaces adaptables: construí vistas con Angular 7, TypeScript, Angular Material y Bootstrap.\n● Trabajo en equipo: usé Git y Azure DevOps dentro de un equipo ágil.\n\nStack: Angular · TypeScript · Angular Material · Bootstrap · Git · Azure DevOps"
       }
     ]
   },
