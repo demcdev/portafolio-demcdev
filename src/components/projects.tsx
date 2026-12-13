@@ -54,7 +54,8 @@ const PROJECTS: Project[] = [
   },
   {
     key: "keralty",
-    title: "Tienda Keralty",
+    title: "Keralty · Colsanitas",
+    link: "https://www.colsanitasecommerce.com/",
     image: "/projects/app-keralty.webp",
     tags: VTEX_STACK,
   },
@@ -111,7 +112,7 @@ const PROJECTS: Project[] = [
   {
     key: "citasGo",
     title: "Citas Go",
-    link: "https://citasgo.vercel.app/",
+    link: "https://citasgo-apfg.vercel.app/",
     image: "/projects/app-citas-go.webp",
     tags: [TAGS.NEXT, TAGS.RN, TAGS.TYPESCRIPT],
   },
