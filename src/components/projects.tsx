@@ -1,136 +1,102 @@
-import { ExternalLink } from "lucide-react"
+import { ExternalLink, Github } from "lucide-react"
 import { useTranslation } from "react-i18next"
 
+type Tag = { name: string; icon: string }
+
 const TAGS = {
-  HTML: {
-    name: "HTML",
-    class: "bg-[#192F5A] text-white",
-    icon: "/tech/HTML.svg",
-  },
-  CSS: {
-    name: "CSS",
-    class: "bg-[#192F5A] text-white",
-    icon: "/tech/CSS.svg",
-  },
-  TAILWIND: {
-    name: "Tailwind",
-    class: "bg-[#192F5A] text-white",
-    icon: "/tech/Tailwind.svg",
-  },
-  JAVASCRIPT: {
-    name: "JavaScript",
-    class: "bg-[#192F5A] text-white",
-    icon: "/tech/JavaScript.svg",
-  },
-  TYPESCRIPT: {
-    name: "TypeScript",
-    class: "bg-[#192F5A] text-white",
-    icon: "/tech/TypeScript.svg",
-  },
-  REACT: {
-    name: "React.js",
-    class: "bg-[#192F5A] text-white",
-    icon: "/tech/React.svg",
-  },
-  ANGULAR: {
-    name: "Angular",
-    class: "bg-[#192F5A] text-white",
-    icon: "/tech/Angular.svg",
-  },
-  ASTRO: {
-    name: "Astro",
-    class: "bg-[#192F5A] text-white",
-    icon: "/tech/Astromd.svg",
-  },
-  VTEX: {
-    name: "Vtex IO",
-    class: "bg-[#192F5A] text-white",
-    icon: "/tech/Vtex.svg",
-  },
-  SHOPIFY: {
-    name: "Shopify",
-    class: "bg-[#192F5A] text-white",
-    icon: "/tech/Shopify.svg",
-  },
-  NODEJS: {
-    name: "Node.js",
-    class: "bg-[#192F5A] text-white",
-    icon: "/tech/NodeJS.svg",
-  },
-  PYTHON: {
-    name: "Python",
-    class: "bg-[#192F5A] text-white",
-    icon: "/tech/Python.svg",
-  },
+  HTML: { name: "HTML", icon: "/tech/HTML.svg" },
+  CSS: { name: "CSS", icon: "/tech/CSS.svg" },
+  TAILWIND: { name: "Tailwind", icon: "/tech/Tailwind.svg" },
+  JAVASCRIPT: { name: "JavaScript", icon: "/tech/JavaScript.svg" },
+  TYPESCRIPT: { name: "TypeScript", icon: "/tech/TypeScript.svg" },
+  REACT: { name: "React.js", icon: "/tech/React.svg" },
+  ANGULAR: { name: "Angular", icon: "/tech/Angular.svg" },
+  GRAPHQL: { name: "GraphQL", icon: "/tech/GraphQL.svg" },
+  VTEX: { name: "Vtex IO", icon: "/tech/Vtex.svg" },
+  SHOPIFY: { name: "Shopify", icon: "/tech/Shopify.svg" },
+  SASS: { name: "Sass", icon: "/tech/Sass.svg" },
+} satisfies Record<string, Tag>
+
+type Project = {
+  key: string
+  title: string
+  link: string
+  github?: string
+  image: string
+  tags: Tag[]
 }
 
-const PROJECTS = [
+const VTEX_STACK = [TAGS.REACT, TAGS.TYPESCRIPT, TAGS.GRAPHQL, TAGS.VTEX]
+
+const PROJECTS: Project[] = [
   {
+    key: "juanValdez",
+    title: "Tienda Juan Valdez",
+    link: "https://www.tiendajuanvaldez.com/",
+    image: "/projects/app-juan-valdez.webp",
+    tags: VTEX_STACK,
+  },
+  {
+    key: "uniandes",
+    title: "Tienda Uniandes",
+    link: "https://tienda.uniandes.edu.co/",
+    image: "/projects/app-uniandes.webp",
+    tags: VTEX_STACK,
+  },
+  {
+    key: "mattelsa",
+    title: "Tienda Mattelsa",
+    link: "https://www.mattelsa.net/",
+    image: "/projects/app-mattelsa.webp",
+    tags: VTEX_STACK,
+  },
+  {
+    key: "vine",
+    title: "Tienda Vine",
+    link: "https://www.vineonline.co.nz/",
+    image: "/projects/app-vine.webp",
+    tags: VTEX_STACK,
+  },
+  {
+    key: "supermall",
+    title: "Tienda Supermall",
+    link: "https://www.supermall.pe/",
+    image: "/projects/app-supermall.webp",
+    tags: VTEX_STACK,
+  },
+  {
+    key: "roomi",
     title: "Colchones Roomi",
-    description: "WEB",
     link: "https://roomishop.mx/",
     image: "/projects/app-roomi.webp",
     tags: [TAGS.HTML, TAGS.CSS, TAGS.JAVASCRIPT, TAGS.SHOPIFY],
   },
   {
-    title: "Uniandes",
-    description: "WEB",
-    link: "https://tienda.uniandes.edu.co/",
-    image: "/projects/app-uniandes.webp",
-    tags: [TAGS.HTML, TAGS.CSS, TAGS.JAVASCRIPT, TAGS.TYPESCRIPT, TAGS.REACT, TAGS.VTEX],
+    key: "bancolombia",
+    title: "Bancolombia Personas",
+    link: "https://www.bancolombia.com/personas",
+    image: "/projects/app-bancolombia-personas.webp",
+    tags: [TAGS.ANGULAR, TAGS.TYPESCRIPT, TAGS.SASS, TAGS.HTML],
   },
   {
+    key: "mercadoLibre",
     title: "Clon Mercado Libre",
-    description: "WEB",
     link: "https://clon-mercado-libre.netlify.app/",
     github: "https://github.com/DemcCode/clon-mercadolibre",
     image: "/projects/app-mercado-libre.webp",
-    tags: [TAGS.HTML, TAGS.TAILWIND, TAGS.JAVASCRIPT, TAGS.TYPESCRIPT, TAGS.REACT],
+    tags: [TAGS.REACT, TAGS.TYPESCRIPT, TAGS.TAILWIND],
   },
   {
-    title: "Bancolombia Personas",
-    description: "WEB",
-    link: "https://www.bancolombia.com/personas",
-    image: "/projects/app-bancolombia-personas.webp",
-    tags: [TAGS.HTML, TAGS.CSS, TAGS.JAVASCRIPT, TAGS.TYPESCRIPT, TAGS.ANGULAR],
-  },
-  {
-    title: "Tienda Juan Valdez",
-    description: "WEB",
-    link: "https://www.tiendajuanvaldez.com/",
-    image: "/projects/app-juan-valdez.webp",
-    tags: [TAGS.HTML, TAGS.CSS, TAGS.JAVASCRIPT, TAGS.TYPESCRIPT, TAGS.REACT, TAGS.VTEX],
-  },
-  {
-    title: "Tienda Mattelsa",
-    description: "WEB",
-    link: "https://www.mattelsa.net/",
-    image: "/projects/app-mattelsa.webp",
-    tags: [TAGS.HTML, TAGS.CSS, TAGS.JAVASCRIPT, TAGS.TYPESCRIPT, TAGS.REACT, TAGS.VTEX],
-  },
-  {
-    title: "Tienda Vine",
-    description: "WEB",
-    link: "https://www.vineonline.co.nz/",
-    image: "/projects/app-vine.webp",
-    tags: [TAGS.HTML, TAGS.CSS, TAGS.JAVASCRIPT, TAGS.TYPESCRIPT, TAGS.REACT, TAGS.VTEX],
-  },
-  {
-    title: "Tienda Supermall",
-    description: "WEB",
-    link: "https://www.supermall.pe/",
-    image: "/projects/app-supermall.webp",
-    tags: [TAGS.HTML, TAGS.CSS, TAGS.JAVASCRIPT, TAGS.TYPESCRIPT, TAGS.REACT, TAGS.VTEX],
-  },
-  {
-    title: "App para agendar Citas",
-    description: "WEB",
+    key: "citas",
+    title: "App para agendar citas",
     link: "https://app-agendamiento-citas.netlify.app/",
-    github: "/",
     image: "/projects/app-citas.webp",
-    tags: [TAGS.HTML, TAGS.CSS, TAGS.JAVASCRIPT, TAGS.ANGULAR],
+    tags: [TAGS.ANGULAR, TAGS.HTML, TAGS.CSS, TAGS.JAVASCRIPT],
   },
 ]
+
+const linkClass =
+  "inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white border border-white/30 rounded-xl px-4 py-2 text-sm font-bold transition-all w-fit"
 
 export function Projects() {
   const { t } = useTranslation()
@@ -150,11 +116,11 @@ export function Projects() {
           </div>
         </div>
 
-        {/* Masonry Grid */}
+        {/* Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {PROJECTS.map((project, index) => (
             <div
-              key={index}
+              key={project.key}
               className="group relative rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 bg-background hover-lift reveal aspect-4/4"
               style={{ transitionDelay: `${index * 100}ms` }}
             >
@@ -164,37 +130,40 @@ export function Projects() {
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 loading="lazy"
               />
-              
-              {/* Hover Overlay - Always visible on mobile, hover on desktop */}
-              <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/50 to-transparent opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-5 md:p-6">
+
+              {/* Overlay - always visible on mobile, on hover/focus on desktop */}
+              <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/50 to-transparent opacity-100 md:opacity-0 md:group-hover:opacity-100 md:group-focus-within:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-5 md:p-6">
                 <h3 className="text-xl md:text-2xl font-bold text-white mb-1">
                   {project.title}
                 </h3>
-                <p className="text-gray-300 text-xs md:text-sm font-medium mb-4">
-                  {project.description}
+                <p className="text-gray-200 text-xs md:text-sm font-medium mb-4">
+                  {t(`projects.items.${project.key}`)}
                 </p>
-                
+
                 <div className="flex flex-wrap gap-2 mb-6">
                   {project.tags.map((tag) => (
                     <span
                       key={tag.name}
-                      className={`flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider ${tag.class}`}
+                      className="flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-[#192F5A] text-white"
                     >
-                      <img src={tag.icon} alt={tag.name} className="w-3.5 h-3.5" />
+                      <img src={tag.icon} alt="" className="w-3.5 h-3.5" />
                       {tag.name}
                     </span>
                   ))}
                 </div>
 
-                <a
-                  href={project.link}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white border border-white/30 rounded-xl px-4 py-2 text-sm font-bold transition-all w-fit"
-                >
-                  <ExternalLink className="w-4 h-4" />
-                  Preview
-                </a>
+                <div className="flex flex-wrap gap-2">
+                  <a href={project.link} target="_blank" rel="noopener noreferrer" className={linkClass}>
+                    <ExternalLink className="w-4 h-4" />
+                    {t("projects.preview")}
+                  </a>
+                  {project.github && (
+                    <a href={project.github} target="_blank" rel="noopener noreferrer" className={linkClass}>
+                      <Github className="w-4 h-4" />
+                      {t("projects.code")}
+                    </a>
+                  )}
+                </div>
               </div>
             </div>
           ))}

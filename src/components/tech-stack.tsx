@@ -14,7 +14,6 @@ const technologies = [
   { name: "Node.js", icon: "/tech/NodeJS.svg" },
   { name: "Express", icon: "/tech/Express.svg" },
   { name: "MongoDB", icon: "/tech/MongoDB.svg" },
-  { name: "Python", icon: "/tech/Python.svg" },
   { name: "GraphQL", icon: "/tech/GraphQL.svg" },
   { name: "Shopify", icon: "/tech/Shopify.svg" },
   { name: "Vtex", icon: "/tech/Vtex.svg" },
