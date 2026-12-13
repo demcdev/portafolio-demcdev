@@ -19,11 +19,11 @@
     "myResume": "Mi currículum",
     "ai": "Uso IA a diario con:",
     "greeting": "Hola, soy Diego Mora",
-    "available": "Disponible para roles remotos"
+    "available": "Disponible"
   },
   "about": {
     "title": "Sobre mí",
-    "description": "Soy desarrollador frontend semi senior (mid-level) con React, TypeScript y Angular, con especialidad en eCommerce (VTEX IO y Shopify). Construyo interfaces web rápidas, accesibles y fáciles de usar.\n\nLlevo más de 6 años en desarrollo frontend, primero en banca digital con Angular (Bancolombia, Banco BHD) y hoy en eCommerce en Tita Media. Uso Claude Code y Cursor con agentes de IA, servidores MCP, skills y plugins para desarrollar, documentar y probar, y reviso cada cambio antes de integrarlo. También tengo experiencia en Next.js con VTEX FastStore y he hecho servicios middleware con Node.js. En proyectos personales como Citas Go uso Next.js y React Native.\n\nBusco un rol remoto como Frontend Developer en producto o eCommerce. Estudio Ingeniería de Sistemas en la UNAD.",
+    "description": "Soy desarrollador frontend semi senior (mid-level) con React, TypeScript y Angular, con especialidad en eCommerce (VTEX IO y Shopify). Construyo interfaces web rápidas, accesibles y fáciles de usar.\n\nLlevo más de 6 años en desarrollo frontend, primero en banca digital con Angular (Bancolombia, Banco BHD) y hoy en eCommerce en Tita Media. Uso Claude Code y Cursor con agentes de IA, servidores MCP, skills y plugins para desarrollar, documentar y probar, con pruebas y control de calidad antes de publicar. También tengo experiencia en Next.js con VTEX FastStore y he hecho servicios middleware con Node.js. En proyectos personales como Citas Go uso Next.js y React Native.\n\nBusco un rol como Frontend Developer en producto o eCommerce, remoto, híbrido o presencial. Estudio Ingeniería de Sistemas en la UNAD.",
     "services": [
       {
         "title": "Frontend con React y TypeScript",
@@ -60,7 +60,7 @@
         "title": "Mid-Level Frontend Developer – React, TypeScript, VTEX IO",
         "company": "Tita Media · Remoto",
         "period": "Enero 2023 - Actualidad",
-        "description": "Agencia de eCommerce y Paid Media. Desarrollo y mantengo tiendas en VTEX IO y Shopify para marcas como Juan Valdez, Keralty, Trendy, Mario Hernández, Mattelsa y Uniandes, entre otras. Hoy integro la inteligencia artificial en mi flujo de trabajo para entregar más rápido, con más calidad y aportar más valor a cada marca.\n\n● Rendimiento y SEO: aumenté un 40 % la velocidad de carga de tiendas VTEX como Enrutalo, Bsoul y Uniandes. Reestructuré el HTML semántico, optimicé metaetiquetas y URLs y apliqué carga eficiente de recursos; las mejoras se reflejaron en rendimiento, accesibilidad y SEO en Lighthouse.\n● Conversión: en la tienda de Juan Valdez corregí la duplicación de productos con attachments en el minicart validando los datos enviados al carrito. Los usuarios pudieron ajustar cantidades sin errores y las conversiones subieron un 20 %.\n● Desarrollo en VTEX IO: creo módulos desde cero y extiendo componentes nativos con React, TypeScript y GraphQL. También desarrollo con Next.js sobre VTEX FastStore y he construido servicios middleware con Node.js.\n● Shopify: adapto temas con Liquid e implemento mejoras de experiencia de usuario.\n● Ciclo completo: participo desde el levantamiento de requerimientos hasta las pruebas y la salida a producción.\n● Desarrollo asistido por IA: uso Claude Code y Cursor con agentes, servidores MCP, skills y plugins para desarrollar funcionalidades, documentar, generar pruebas y refactorizar, revisando cada cambio antes de integrarlo.\n● Ideación con IA: la uso para explorar ideas y proponer mejoras de experiencia que aportan valor al usuario y a la marca.\n\nStack: React · TypeScript · GraphQL · VTEX IO · Shopify · Liquid · Sass · Git · Scrum\nIA: Claude Code · Cursor · Agentes de IA · Servidores MCP · Skills y plugins"
+        "description": "Agencia de eCommerce y Paid Media. Desarrollo y mantengo tiendas en VTEX IO y Shopify para marcas como Juan Valdez, Keralty, Trendy, Mario Hernández, Mattelsa y Uniandes, entre otras. Hoy integro la inteligencia artificial en mi flujo de trabajo para entregar más rápido, con más calidad y aportar más valor a cada marca.\n\n● Rendimiento y SEO: aumenté un 40 % la velocidad de carga de tiendas VTEX como Enrutalo, Bsoul y Uniandes. Reestructuré el HTML semántico, optimicé metaetiquetas y URLs y apliqué carga eficiente de recursos; las mejoras se reflejaron en rendimiento, accesibilidad y SEO en Lighthouse.\n● Conversión: en la tienda de Juan Valdez corregí la duplicación de productos con attachments en el minicart validando los datos enviados al carrito. Los usuarios pudieron ajustar cantidades sin errores y las conversiones subieron un 20 %.\n● Desarrollo en VTEX IO: creo módulos desde cero y extiendo componentes nativos con React, TypeScript y GraphQL. También desarrollo con Next.js sobre VTEX FastStore y he construido servicios middleware con Node.js.\n● Shopify: adapto temas con Liquid e implemento mejoras de experiencia de usuario.\n● Ciclo completo: participo desde el levantamiento de requerimientos hasta las pruebas y la salida a producción.\n● Desarrollo asistido por IA: uso Claude Code y Cursor con agentes, servidores MCP, skills y plugins para desarrollar funcionalidades, documentar, generar pruebas y refactorizar, con control de calidad antes de publicar.\n● Ideación con IA: la uso para explorar ideas y proponer mejoras de experiencia que aportan valor al usuario y a la marca.\n\nStack: React · TypeScript · GraphQL · VTEX IO · Shopify · Liquid · Sass · Git · Scrum\nIA: Claude Code · Cursor · Agentes de IA · Servidores MCP · Skills y plugins"
       },
       {
         "title": "Desarrollador Frontend – Angular, TypeScript",
@@ -115,7 +115,7 @@
   },
   "footer": {
     "ctaTitle": "¿Buscas un Frontend Developer con React, TypeScript e IA?",
-    "ctaSubtitle": "Disponible para roles remotos. Trabajo con IA a diario para entregar funcionalidades más rápido, con pruebas y revisión de cada cambio.",
+    "ctaSubtitle": "Disponible para roles remotos, híbridos o presenciales. Trabajo con IA a diario para entregar funcionalidades más rápido, con pruebas y control de calidad.",
     "email": "Email",
     "resume": "Currículum",
     "aiLabel": "Mi flujo con IA"
@@ -125,7 +125,7 @@
     "label": "Sesión de ejemplo",
     "replay": "Repetir",
     "aria": "Sesión de ejemplo: cambio del logo del header en la tienda Trendy con Claude Code",
-    "intro": "Así trabajo con un agente de IA: yo pido y reviso, el agente propone y ejecuta.",
+    "intro": "Así trabajo con un agente de IA: yo defino y valido, el agente propone y ejecuta.",
     "me": "Yo",
     "agent": "Agente",
     "prompt": "Cambia el logo del header de la tienda Trendy por la nueva versión",
@@ -175,12 +175,12 @@
       },
       {
         "who": "me",
-        "step": "Revisión",
+        "step": "Validación",
         "kind": "review",
-        "text": "Reviso el cambio, lo apruebo y sale a producción"
+        "text": "Valido el resultado, lo apruebo y sale a producción"
       }
     ],
-    "done": "Tarea lista: probada, auditada, documentada y revisada por mí",
+    "done": "Tarea lista: probada, auditada, documentada y validada por mí",
     "source": "Tarea de Asana"
   },
   "stackGroups": {
