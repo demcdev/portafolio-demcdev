@@ -180,7 +180,8 @@
         "text": "Reviso el cambio, lo apruebo y sale a producción"
       }
     ],
-    "done": "Tarea lista: probada, auditada, documentada y revisada por mí"
+    "done": "Tarea lista: probada, auditada, documentada y revisada por mí",
+    "source": "Tarea de Asana"
   },
   "stackGroups": {
     "frontend": "Frontend",

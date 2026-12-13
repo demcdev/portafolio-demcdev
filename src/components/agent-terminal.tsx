@@ -11,6 +11,7 @@ import {
   RotateCcw,
   Search,
   ShieldCheck,
+  SquareCheck,
   User,
   UserCheck,
   type LucideIcon,
@@ -109,7 +110,13 @@ export function AgentTerminal() {
 
         {/* Request */}
         <div className="rounded-lg border border-border bg-background px-3 py-2.5">
-          <Actor who="me" />
+          <div className="flex items-center justify-between gap-2">
+            <Actor who="me" />
+            <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-muted-foreground">
+              <SquareCheck className="w-3.5 h-3.5" aria-hidden="true" />
+              {t("terminal.source")}
+            </span>
+          </div>
           <p className="m-0 mt-1.5 font-mono text-[0.8rem] md:text-sm text-foreground min-h-[2.6em]">
             <span className="sr-only">{prompt}</span>
             <span aria-hidden="true">
