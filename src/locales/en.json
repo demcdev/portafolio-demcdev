@@ -32,9 +32,18 @@
       }
     ],
     "stats": [
-      { "value": "6+", "label": "Years in frontend development" },
-      { "value": "+40%", "label": "Faster load times on VTEX stores" },
-      { "value": "+20%", "label": "Conversions on the Juan Valdez store" }
+      {
+        "value": "6+",
+        "label": "Years in frontend development"
+      },
+      {
+        "value": "+40%",
+        "label": "Faster load times on VTEX stores"
+      },
+      {
+        "value": "+20%",
+        "label": "Conversions on the Juan Valdez store"
+      }
     ]
   },
   "experience": {
@@ -44,25 +53,25 @@
         "title": "Mid-Level Frontend Developer – React, TypeScript, VTEX IO",
         "company": "Tita Media · Remote",
         "period": "January 2023 - Present",
-        "description": "I build eCommerce stores on VTEX IO and Shopify for brands across industries, from requirements through testing and release, in cross-functional Scrum teams.\n\n● Increased load speed by 40% on VTEX stores such as Enrutalo, Bsoul and Uniandes by optimizing semantic structure, meta tags, URLs and resource loading, improving performance, accessibility and SEO as measured in Lighthouse.\n● Raised conversions by 20% on the Juan Valdez store by fixing product duplication with attachments in the minicart, validating the data sent to the cart.\n● Built modules from scratch and customized native VTEX IO components with React, TypeScript and GraphQL.\n● Adapted Shopify themes with Liquid and implemented functional UX improvements.\n● I work with Claude Code and Cursor, using AI agents to build features, write documentation, generate tests and refactor components, reviewing every change before merging it."
+        "description": "eCommerce and Paid Media agency. I build and maintain VTEX IO and Shopify stores for brands such as Juan Valdez, Keralty, Trendy, Mario Hernández, Mattelsa and Uniandes, among others. Today I integrate AI into my workflow to deliver faster, with higher quality, and bring more value to each brand.\n\n● Performance & SEO: increased load speed by 40% on VTEX stores such as Enrutalo, Bsoul and Uniandes. I restructured semantic HTML, optimized meta tags and URLs and applied efficient resource loading, with gains in performance, accessibility and SEO as measured in Lighthouse.\n● Conversion: on the Juan Valdez store I fixed product duplication with attachments in the minicart by validating the data sent to the cart. Users could adjust quantities without errors and conversions rose by 20%.\n● VTEX IO development: I build modules from scratch and extend native components with React, TypeScript and GraphQL.\n● Shopify: I customize themes with Liquid and ship UX improvements.\n● End-to-end delivery: I take part from requirements gathering through testing and release to production.\n● AI-assisted development: I use Claude Code and Cursor with agents to build features, write documentation, generate tests and refactor, reviewing every change before merging it.\n● AI ideation: I use it to explore ideas and propose UX improvements that bring value to users and the brand.\n\nStack: React · TypeScript · GraphQL · VTEX IO · Shopify · Liquid · Sass · Git · Scrum\nAI: Claude Code · Cursor · AI agents · MCP"
       },
       {
         "title": "Frontend Developer – Angular, TypeScript",
         "company": "PRAGMA · Remote",
         "period": "October 2021 - September 2022",
-        "description": "Digital banking frontend for clients in Colombia and the Dominican Republic.\n\n● Built reusable components with Angular, TypeScript, Sass and HTML for Bancolombia's personal banking portal, making the frontend easier to scale.\n● Implemented unit tests with Jasmine and Karma for Banco BHD's digital banking, increasing frontend coverage and stability."
+        "description": "Software consultancy. I worked on the digital banking frontend for Bancolombia (Colombia) and Banco BHD (Dominican Republic).\n\n● Bancolombia – Personal Banking Portal: built reusable components with Angular, TypeScript, Sass and HTML, making the portal's frontend easier to scale and maintain.\n● Banco BHD: implemented unit tests with Jasmine and Karma, increasing frontend coverage and stability for the digital banking platform.\n● Teamwork: managed tasks and code with Azure DevOps and Git in agile teams.\n\nStack: Angular · TypeScript · Sass · HTML · Jasmine · Karma · Azure DevOps · Git"
       },
       {
         "title": "Frontend Developer – SAPUI5 / SAP Fiori",
         "company": "Newsol Consulting · Remote",
         "period": "February 2021 - October 2021",
-        "description": "● Built enterprise applications with SAP Fiori and SAPUI5 using JavaScript, HTML, CSS and jQuery in SAP Business Application Studio on Cloud Foundry, improving the user experience."
+        "description": "SAP consultancy. I built SAP Fiori enterprise applications for the firm's clients.\n\n● SAP Fiori apps: built interfaces with SAPUI5, JavaScript, HTML, CSS and jQuery that improved the user experience of business processes.\n● Integration: consumed OData services to display and update SAP data.\n● Cloud environment: developed and deployed in SAP Business Application Studio on SAP BTP (Cloud Foundry), with version control on GitHub.\n\nStack: SAPUI5 · SAP Fiori · JavaScript · jQuery · OData · SAP BTP · GitHub"
       },
       {
         "title": "Frontend Developer – Angular",
         "company": "IAS Software · Medellín",
         "period": "January 2019 - May 2019",
-        "description": "● Built responsive interfaces for Bancolombia's frontend system with Angular 7, Angular Material and Bootstrap.\n● Worked with Git and agile methodologies within a development team."
+        "description": "I built interfaces for Bancolombia's frontend system.\n\n● Responsive interfaces: built views with Angular 7, TypeScript, Angular Material and Bootstrap.\n● Teamwork: used Git and Azure DevOps in an agile team.\n\nStack: Angular · TypeScript · Angular Material · Bootstrap · Git · Azure DevOps"
       }
     ]
   },
