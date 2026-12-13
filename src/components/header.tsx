@@ -12,6 +12,7 @@ export function Header() {
     { href: "#stack", label: t("header.stack") },
     { href: "#work", label: t("header.work") },
     { href: "#experience", label: t("header.experience") },
+    { href: "#contact", label: t("header.contact") },
   ]
 
   const toggleLanguage = () => {

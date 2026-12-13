@@ -10,101 +10,88 @@
   "hero": {
     "hello": "Hola",
     "im": "Soy Diego Mora",
-    "role": "Desarrollador de Software",
-    "gotProject": "¿Tienes un proyecto?",
-    "myResume": "Mi currículum",
-    "techs": [
-      "HTML5",
-      "CSS",
-      "Javascript",
-      "Node.js",
-      "React",
-      "Git",
-      "Github"
-    ]
+    "role": "Frontend Developer",
+    "tagline": "Mid-level · React · TypeScript · eCommerce en VTEX IO y Shopify",
+    "myResume": "Mi currículum"
   },
   "about": {
     "title": "Sobre mí",
-    "description": "Me especializo en desarrollo web y aplicaciones modernas, creando soluciones escalables, eficientes y enfocadas en la experiencia del usuario.\n\nActualmente estudio Ingeniería en Sistemas y profundizo constantemente en Inteligencia Artificial, aplicándola para automatizar procesos y construir productos digitales más inteligentes y eficientes.",
+    "description": "Soy desarrollador frontend semi senior (mid-level) especializado en React y TypeScript. Construyo interfaces de eCommerce rápidas, accesibles y fáciles de usar para marcas que venden en VTEX IO y Shopify.\n\nLlevo más de 6 años en desarrollo frontend, primero en banca digital con Angular (Bancolombia, Banco BHD) y hoy en eCommerce en Tita Media. Uso Claude Code y Cursor con agentes de IA para desarrollar, documentar y probar, y reviso cada cambio antes de integrarlo.\n\nBusco un rol remoto como Frontend Developer en producto o eCommerce. Estudio Ingeniería de Sistemas en la UNAD.",
     "services": [
-      { 
-        "title": "Desarrollo Web & Mobile", 
-        "subtitle": "Aplicaciones modernas y escalables" 
+      {
+        "title": "Frontend con React y TypeScript",
+        "subtitle": "Componentes reutilizables, GraphQL y buenas prácticas"
       },
-      { 
-        "title": "Soluciones con IA", 
-        "subtitle": "Automatización inteligente y optimización de procesos" 
+      {
+        "title": "eCommerce en VTEX IO y Shopify",
+        "subtitle": "Rendimiento, accesibilidad y SEO técnico medidos en Lighthouse"
       },
-      { 
-        "title": "Cloud & Hosting", 
-        "subtitle": "Infraestructura robusta y confiable" 
+      {
+        "title": "IA aplicada al desarrollo",
+        "subtitle": "Claude Code, Cursor y agentes para desarrollar, documentar y probar"
       }
     ],
     "stats": [
-      { "value": "4 +", "label": "Años innovando" },
-      { "value": "30 +", "label": "PROYECTOS WEB Y APLICACIONES DESARROLLADAS" },
-      { "value": "100 +", "label": "ENFOQUE EN CALIDAD Y BUENAS PRÁCTICAS" }
+      { "value": "6+", "label": "Años en desarrollo frontend" },
+      { "value": "+40%", "label": "Velocidad de carga en tiendas VTEX" },
+      { "value": "+20%", "label": "Conversiones en la tienda de Juan Valdez" }
     ]
   },
   "experience": {
     "title": "Experiencia Laboral",
     "items": [
       {
-        "title": "Frontend React Developer",
-        "company": "Tita Media",
-        "period": "Enero 2023 - Actualmente...",
-        "description": "Responsabilidades:\n\n● Participo activamente en todo el ciclo de desarrollo de producto, desde la recopilación de requerimientos hasta la implementación y pruebas, colaborando con equipos multidisciplinarios bajo la metodología ágil SCRUM y fomentando una comunicación clara y orientada a resultados.\n● Desarrollo tiendas e-commerce en plataformas como VTEX y Shopify, utilizando React, JavaScript, TypeScript, HTML, CSS, Sass y GraphQL.\n● Personalizo componentes nativos y desarrollo módulos desde cero en VTEX; en Shopify, adapto temas mediante Liquid e implemento mejoras funcionales para optimizar la experiencia de usuario.\n\nLogros:\n\n● Optimicé el rendimiento, accesibilidad y SEO en tiendas VTEX como Enrutalo, Bsoul y Uniandes, aplicando prácticas de estructura semántica, optimización de metaetiquetas, limpieza de URLs y estrategias de carga eficiente, logrando un incremento del 40% en la velocidad de carga y mejoras sustanciales en las métricas de Lighthouse.\n● Mejoré la experiencia de usuario en la tienda de Juan Valdez resolviendo un problema de duplicación de productos con attachments en el minicart.\n● Implementé una validación precisa de los datos enviados al carrito, permitiendo que los usuarios ajustaran cantidades sin generar duplicados, lo que resultó en un proceso de compra más fluido y un aumento del 20% en las conversiones."
+        "title": "Mid-Level Frontend Developer – React, TypeScript, VTEX IO",
+        "company": "Tita Media · Remoto",
+        "period": "Enero 2023 - Actualidad",
+        "description": "Desarrollo tiendas eCommerce en VTEX IO y Shopify para marcas de distintos sectores, desde los requerimientos hasta las pruebas y la salida a producción, en equipos Scrum multidisciplinarios.\n\n● Aumenté un 40 % la velocidad de carga de tiendas VTEX como Enrutalo, Bsoul y Uniandes optimizando la estructura semántica, las metaetiquetas, las URLs y la carga de recursos, con mejoras en rendimiento, accesibilidad y SEO medidas en Lighthouse.\n● Subí un 20 % las conversiones de la tienda de Juan Valdez al resolver la duplicación de productos con attachments en el minicart, validando los datos enviados al carrito.\n● Desarrollé módulos desde cero y personalicé componentes nativos de VTEX IO con React, TypeScript y GraphQL.\n● Adapté temas de Shopify con Liquid e implementé mejoras funcionales de experiencia de usuario.\n● Trabajo con Claude Code y Cursor, apoyándome en agentes de IA para desarrollar funcionalidades, documentar, generar pruebas y refactorizar componentes, revisando cada cambio antes de integrarlo."
       },
       {
-        "title": "Desarrollador de software",
-        "company": "Pragma",
+        "title": "Desarrollador Frontend – Angular, TypeScript",
+        "company": "PRAGMA · Remoto",
         "period": "Octubre 2021 - Septiembre 2022",
-        "description": "Responsabilidades:\n\n● Desarrollé e implementé componentes reutilizables en el portal de personas de Bancolombia utilizando Angular, TypeScript, Sass y HTML, mejorando la escalabilidad del front.\n● Implementé pruebas unitarias con Jasmine y Karma, mejorando la cobertura y estabilidad del frontend de la banca digital del Banco BHD (República Dominicana)."
+        "description": "Frontend de banca digital para clientes de Colombia y República Dominicana.\n\n● Desarrollé componentes reutilizables con Angular, TypeScript, Sass y HTML para el portal de personas de Bancolombia, lo que hizo el frontend más fácil de escalar.\n● Implementé pruebas unitarias con Jasmine y Karma en la banca digital del Banco BHD y aumenté la cobertura y la estabilidad del frontend."
       },
       {
-        "title": "Desarrollador de software",
-        "company": "Newsol Consulting",
-        "period": "Febreo 2021 - Octubre 2021",
-        "description": "Responsabilidades:\n\n● Desarrollé e implementé aplicaciones empresariales usando SAP Fiori y SAPUI5, mejorando la experiencia de usuario.\n● Utilicé tecnologías como JavaScript, HTML, CSS y jQuery, integradas en el entorno de desarrollo SAP Business Application Studio sobre Cloud Foundry."
+        "title": "Desarrollador Frontend – SAPUI5 / SAP Fiori",
+        "company": "Newsol Consulting · Remoto",
+        "period": "Febrero 2021 - Octubre 2021",
+        "description": "● Desarrollé aplicaciones empresariales con SAP Fiori y SAPUI5 usando JavaScript, HTML, CSS y jQuery en SAP Business Application Studio sobre Cloud Foundry, mejorando la experiencia de usuario."
       },
       {
-        "title": "Desarrollador de software",
-        "company": "IAS Software",
+        "title": "Desarrollador Frontend – Angular",
+        "company": "IAS Software · Medellín",
         "period": "Enero 2019 - Mayo 2019",
-        "description": "Responsabilidades:\n\n● Participé en el desarrollo del sistema frontend para Bancolombia, utilizando Angular 7, Angular Material y Bootstrap para construir interfaces intuitivas y adaptables.\n● Aplicación de control de versiones y flujo de trabajo en equipo con herramientas como Git y metodologías ágiles."
+        "description": "● Construí interfaces adaptables para el sistema frontend de Bancolombia con Angular 7, Angular Material y Bootstrap.\n● Trabajé con Git y metodologías ágiles dentro de un equipo de desarrollo."
       }
     ]
   },
   "projects": {
     "title": "Proyectos",
-    "subtitle": "Proyectos que marcaron la diferencia.",
-    "items": [
-      { "alt": "App Roomi - Buscador de roomies" },
-      { "alt": "App Uniandes - Plataforma universitaria" },
-      { "alt": "Mercado Libre - Clon de e-commerce" },
-      { "alt": "Bancolombia Personas - App bancaria" },
-      { "alt": "Juan Valdez - App de pedidos de café" },
-      { "alt": "Mattelsa - E-commerce de moda" },
-      { "alt": "Vine - Plataforma de video social" },
-      { "alt": "Supermall - Guía de centro comercial" },
-      { "alt": "Posts - Feed de redes sociales" },
-      { "alt": "Citas - Sistema de citas médicas" }
-    ]
+    "subtitle": "Tiendas en producción y proyectos personales en los que he trabajado.",
+    "preview": "Ver sitio",
+    "code": "Código",
+    "items": {
+      "juanValdez": "VTEX IO · Corregí la duplicación de productos en el minicart: +20 % conversiones",
+      "uniandes": "VTEX IO · Rendimiento, accesibilidad y SEO técnico medidos en Lighthouse",
+      "mattelsa": "VTEX IO · Desarrollo frontend con React y TypeScript",
+      "vine": "VTEX IO · Desarrollo frontend con React y TypeScript",
+      "supermall": "VTEX IO · Desarrollo frontend con React y TypeScript",
+      "roomi": "Shopify · Adaptación del tema con Liquid",
+      "bancolombia": "PRAGMA · Componentes reutilizables en Angular y TypeScript",
+      "mercadoLibre": "Proyecto personal · React, TypeScript y Tailwind",
+      "citas": "Proyecto personal · Agendamiento de citas en Angular"
+    }
   },
   "stack": {
-    "toolkit": "El Kit de Herramientas",
-    "title": "Experiencia Técnica",
-    "subtitle": "Una visualización estilo bento de las tecnologías que utilizo para dar vida a ideas complejas.",
-    "frontendArchitecture": "Arquitectura Frontend",
-    "scalableApis": "APIs Escalables",
-    "devopsCloud": "DevOps y Nube"
+    "toolkit": "Stack",
+    "title": "Tecnologías",
+    "subtitle": "Las herramientas con las que trabajo a diario en frontend y eCommerce, y las que uso en backend mientras aprendo."
   },
   "footer": {
-    "ctaTitle": "¿Listo para empezar un proyecto?",
-    "ctaSubtitle": "Construyamos algo increíble juntos",
-    "getInTouch": "Ponerse en contacto",
-    "rights": "Todos los derechos reservados.",
-    "designedWith": "Diseñado con v0",
-    "siteInfo": "Información del sitio"
+    "ctaTitle": "¿Buscas un Frontend Developer con React y TypeScript?",
+    "ctaSubtitle": "Disponible para roles remotos. Escríbeme o descarga mi CV.",
+    "email": "Email",
+    "resume": "Currículum"
   }
 }

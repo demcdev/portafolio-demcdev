@@ -1,5 +1,5 @@
 import { useTranslation } from "react-i18next"
-import { MonitorSmartphone, Cpu, Cloud } from "lucide-react"
+import { Code2, ShoppingCart, Bot } from "lucide-react"
 
 export function About() {
   const { t } = useTranslation()
@@ -7,7 +7,7 @@ export function About() {
   const services = t("about.services", { returnObjects: true }) as { title: string, subtitle: string }[]
   const stats = t("about.stats", { returnObjects: true }) as { value: string, label: string }[]
 
-  const serviceIcons = [<MonitorSmartphone key="web" />, <Cpu key="ai" />, <Cloud key="cloud" />]
+  const serviceIcons = [<Code2 key="frontend" />, <ShoppingCart key="ecommerce" />, <Bot key="ai" />]
 
   return (
     <section id="about" className="py-8 md:py-16 bg-muted/30 text-foreground overflow-hidden">

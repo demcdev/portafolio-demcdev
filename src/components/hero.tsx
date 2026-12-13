@@ -20,9 +20,12 @@ export function Hero() {
                 {t("hero.im")}
               </p>
             </div>
-            <h1 className="text-4xl sm:text-5xl md:text-7xl font-black mb-6 md:mb-10 tracking-tight leading-tight text-foreground animate-reveal-up" style={{ animationDelay: '300ms', opacity: 0 }}>
+            <h1 className="text-4xl sm:text-5xl md:text-7xl font-black mb-3 md:mb-4 tracking-tight leading-tight text-foreground animate-reveal-up" style={{ animationDelay: '300ms', opacity: 0 }}>
               {t("hero.role")}
             </h1>
+            <p className="text-base md:text-xl text-muted-foreground font-medium mb-6 md:mb-10 animate-reveal-up" style={{ animationDelay: '350ms', opacity: 0 }}>
+              {t("hero.tagline")}
+            </p>
             
             <div className="flex flex-wrap justify-center md:justify-start gap-3 md:gap-4 animate-reveal-up" style={{ animationDelay: '400ms', opacity: 0 }}>
               <Button asChild className="bg-[#2ec766] hover:bg-[#28b35c] text-white rounded-md px-8 py-4 md:py-6 text-lg font-semibold border-none transition-all hover-lift w-full sm:w-auto">

@@ -1,71 +1,35 @@
-# React + TypeScript + Vite – Portfolio Web
+# Portafolio – Diego Mora · Frontend Developer
 
-Este proyecto es mi **portafolio web personal**, construido con **React + TypeScript + Vite**, enfocado en alto rendimiento, buenas prácticas y una experiencia moderna tanto para usuarios como para reclutadores.
+Portafolio personal publicado en **https://diegomora.netlify.app**.
+Mid-level Frontend Developer con React y TypeScript, especializado en eCommerce sobre VTEX IO y Shopify.
 
-El objetivo del portafolio es **mostrar mis habilidades técnicas, proyectos, experiencia y enfoque profesional** como desarrollador frontend, de forma clara, rápida y escalable.
+## Stack
 
----
+- React 19 + TypeScript + Vite
+- Tailwind CSS 4
+- i18next (español / inglés)
+- lucide-react
 
-## 🚀 Tech Stack
+## Secciones
 
-- **React** – UI moderna y componetizada
-- **TypeScript** – Tipado fuerte y mantenibilidad
-- **Vite** – Build ultra rápido con HMR
-- **ESLint** – Calidad y consistencia de código
-- **SWC / Babel** – Fast Refresh según configuración
+- **Hero**: rol, propuesta de valor y descarga del CV
+- **Sobre mí**: perfil, especialidades y métricas (+40 % velocidad, +20 % conversiones)
+- **Tecnologías**: stack que uso a diario
+- **Proyectos**: tiendas en producción (VTEX IO, Shopify) y proyectos personales
+- **Experiencia**: trayectoria laboral (alineada con LinkedIn y el CV)
+- **Contacto**: LinkedIn, GitHub, email y CV
 
----
+## Contenido
 
-## 📂 Estructura del Portafolio
+- Textos: `src/locales/es.json` y `src/locales/en.json`
+- CV descargable: `public/files/CV_DiegoMora_FrontendDeveloper.pdf`
+- Imagen para compartir (Open Graph): `public/og-image.png`
 
-El portafolio incluye las siguientes secciones clave:
-
-### 🧑‍💻 Hero / Presentación
-- Nombre y rol profesional
-- Breve pitch personal
-- CTA (contacto, CV, proyectos)
-
-### 👤 Sobre mí
-- Perfil profesional
-- Stack principal
-- Enfoque de trabajo y valores
-- Objetivos a corto y mediano plazo
-
-### 🛠️ Habilidades
-- Tecnologías frontend (React, TypeScript, etc.)
-- Herramientas y workflows
-- Buenas prácticas (performance, clean code, accesibilidad)
-
-### 📁 Proyectos
-- Proyectos destacados
-- Descripción, stack y retos técnicos
-- Enlaces a demo y repositorio
-- Casos reales o simulados
-
-### 💼 Experiencia
-- Experiencia laboral o freelance
-- Rol, responsabilidades y logros
-- Tecnologías utilizadas
-
-### 📚 Educación & Certificaciones
-- Formación académica
-- Cursos relevantes
-- Certificaciones técnicas
-
-### ✍️ Opcional: Blog / Artículos
-- Contenido técnico
-- Aprendizajes
-- Casos de estudio
-
-### 📬 Contacto
-- Formulario de contacto
-- Enlaces a redes profesionales (LinkedIn, GitHub)
-- Disponibilidad laboral
-
----
-
-## ⚙️ Desarrollo Local
+## Desarrollo local
 
 ```bash
 npm install
 npm run dev
+npm run build
+npm run lint
+```
