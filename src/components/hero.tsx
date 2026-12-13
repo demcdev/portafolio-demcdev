@@ -1,73 +1,81 @@
-import { Button } from "@/components/ui/button"
 import { useTranslation } from "react-i18next"
-import { Download, Mail, Sparkles } from "lucide-react"
+import { Download, Mail } from "lucide-react"
+import { AgentTerminal } from "./agent-terminal"
+import { AI_TOOLS } from "@/lib/ai-tools"
+
+const btn =
+  "inline-flex items-center justify-center gap-2 rounded-md border-2 px-6 h-12 text-base font-semibold transition-colors w-full sm:w-auto"
 
 export function Hero() {
   const { t } = useTranslation()
 
   return (
-    <section className="relative bg-muted/30 pt-6 md:pt-12 pb-8 overflow-hidden">
+    <section className="relative pt-10 pb-12 md:pt-20 md:pb-24 border-b border-border">
       <div className="max-w-6xl mx-auto px-5 sm:px-6 lg:px-8">
-        <div className="flex flex-col-reverse md:flex-row items-center justify-between gap-12 min-h-[500px]">
-          {/* Left Content */}
-          <div className="flex-1 text-center md:text-left z-10">
-            <h2 className="mt-0 text-2xl md:text-4xl font-bold mb-1 animate-reveal-up" style={{ animationDelay: '100ms', opacity: 0 }}>
-              {t("hero.hello")}
-              <span className="text-brand">.</span>
-            </h2>
-            <div className="flex items-center justify-center md:justify-start gap-4 mb-2 animate-reveal-up" style={{ animationDelay: '200ms', opacity: 0 }}>
-              <div className="h-[2px] w-12 bg-brand" />
-              <p className="text-lg md:text-2xl m-0 font-medium text-muted-foreground">
-                {t("hero.im")}
-              </p>
+        <div className="grid grid-cols-1 lg:grid-cols-[1fr_minmax(0,34rem)] items-center gap-10 lg:gap-14">
+          <div>
+            <div className="flex items-center gap-4 mb-6">
+              <img
+                src="/diegomora.webp"
+                alt="Diego Mora"
+                width={64}
+                height={64}
+                className="size-16 rounded-full object-cover object-top border-2 border-brand/50 bg-muted"
+              />
+              <div>
+                <p className="m-0 text-lg md:text-xl font-semibold">{t("hero.greeting")}</p>
+                <p className="m-0 mt-1 inline-flex items-center gap-2 text-sm text-muted-foreground">
+                  <span className="size-2 rounded-full bg-brand" aria-hidden="true" />
+                  {t("hero.available")}
+                </p>
+              </div>
             </div>
-            <h1 className="text-4xl sm:text-5xl md:text-7xl font-black mb-3 md:mb-4 tracking-tight leading-tight text-foreground animate-reveal-up" style={{ animationDelay: '300ms', opacity: 0 }}>
+
+            <h1 className="m-0 text-5xl sm:text-6xl md:text-7xl font-extrabold tracking-[-0.035em] leading-[0.95]">
               {t("hero.role")}
             </h1>
-            <p className="text-base md:text-xl text-muted-foreground font-medium mb-4 animate-reveal-up" style={{ animationDelay: '350ms', opacity: 0 }}>
+            <p className="mt-5 mb-0 text-lg md:text-xl text-muted-foreground font-medium max-w-[34ch]">
               {t("hero.tagline")}
             </p>
-            <p className="inline-flex items-start md:items-center gap-2 text-left text-balance rounded-2xl bg-brand/10 text-brand-strong px-4 py-2 text-sm md:text-base font-semibold mb-6 md:mb-10 animate-reveal-up" style={{ animationDelay: '375ms', opacity: 0 }}>
-              <Sparkles className="w-4 h-4 shrink-0 mt-0.5 md:mt-0" aria-hidden="true" />
-              {t("hero.ai")}
-            </p>
-            
-            <div className="flex flex-wrap justify-center md:justify-start gap-3 md:gap-4 animate-reveal-up" style={{ animationDelay: '400ms', opacity: 0 }}>
-              <Button asChild className="bg-brand-strong hover:bg-brand-strong/90 text-white h-12 md:h-14 rounded-md px-8 text-lg font-semibold border-none transition-all hover-lift w-full sm:w-auto">
-                <a href="mailto:demcdev@gmail.com">
-                  <Mail className="w-5 h-5" aria-hidden="true" />
-                  {t("header.contact")}
-                </a>
-              </Button>
-              <Button asChild variant="outline" className="group/cv bg-background border-2 border-foreground/80 text-foreground hover:border-brand-strong hover:bg-brand/10 hover:text-brand-strong h-12 md:h-14 rounded-md px-8 text-lg font-semibold transition-all hover-lift w-full sm:w-auto">
-                <a href="/files/CV_DiegoMora_FrontendDeveloper.pdf" download>
-                  <Download className="w-5 h-5 transition-transform group-hover/cv:translate-y-0.5" aria-hidden="true" />
-                  {t("hero.myResume")}
-                </a>
-              </Button>
+
+            <p className="mt-6 mb-0 text-sm md:text-base font-semibold">{t("hero.ai")}</p>
+            <ul className="mt-3 flex flex-wrap gap-2 list-none p-0">
+              {AI_TOOLS.map(({ key, icon: Icon }) => (
+                <li
+                  key={key}
+                  className="inline-flex items-center gap-1.5 rounded-md border border-border bg-card px-2.5 py-1 text-xs md:text-sm font-medium"
+                >
+                  {typeof Icon === "string" ? (
+                    <img src={Icon} alt="" className={`w-4 h-4 ${key === "cursor" ? "dark:invert" : ""}`} />
+                  ) : (
+                    <Icon className="w-4 h-4 text-brand-strong" aria-hidden="true" />
+                  )}
+                  {t(`stack.ai.${key}`)}
+                </li>
+              ))}
+            </ul>
+
+            <div className="mt-8 flex flex-wrap gap-3">
+              <a
+                href="mailto:demcdev@gmail.com"
+                className={`${btn} border-brand-strong bg-brand-strong text-on-brand hover:bg-brand-strong/90`}
+              >
+                <Mail className="w-5 h-5" aria-hidden="true" />
+                {t("header.contact")}
+              </a>
+              <a
+                href="/files/CV_DiegoMora_FrontendDeveloper.pdf"
+                download
+                className={`${btn} group/cv border-border bg-background hover:border-brand-strong hover:text-brand-strong`}
+              >
+                <Download className="w-5 h-5 transition-transform group-hover/cv:translate-y-0.5" aria-hidden="true" />
+                {t("hero.myResume")}
+              </a>
             </div>
           </div>
 
-          {/* Right Content - Profile Image */}
-          <div className="relative flex-1 flex justify-center md:justify-end animate-fade-in" style={{ animationDelay: '500ms', opacity: 0 }}>
-            <div className="relative w-[220px] h-[220px] md:w-[450px] md:h-[450px]">
-              {/* Circular Background with Gradient */}
-              <div className="absolute inset-0 rounded-full bg-gradient-to-br from-brand/15 to-transparent border border-brand/30" />
-              <div className="absolute inset-4 rounded-full border-2 border-brand/20" />
-              
-              {/* Profile Image */}
-              <div className="absolute inset-0 rounded-full overflow-hidden border-4 border-brand/40 shadow-[0_12px_32px_-12px_rgba(0,0,0,0.25)]">
-                <img
-                  src="/diegomora.webp"
-                  alt="Diego Mora"
-                  className="w-full object-cover translate-y-4"
-                />
-              </div>
-
-              {/* Decorative Elements */}
-              <div className="absolute -top-4 -left-4 text-4xl text-brand/50 font-light rotate-12 select-none">&lt;</div>
-              <div className="absolute -bottom-4 -right-4 text-4xl text-brand/50 font-light -rotate-12 select-none">&gt;</div>
-            </div>
+          <div className="flex justify-center lg:justify-end">
+            <AgentTerminal />
           </div>
         </div>
       </div>

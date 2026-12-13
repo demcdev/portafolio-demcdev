@@ -10,7 +10,7 @@ const CV_URL = "/files/CV_DiegoMora_FrontendDeveloper.pdf"
 // One shape for every action: same height, border width, padding and weight.
 const baseBtn =
   "inline-flex items-center justify-center gap-2 rounded-md border-2 px-5 min-h-11 text-sm md:text-base font-semibold transition-colors"
-const primaryBtn = `${baseBtn} border-brand-strong bg-brand-strong text-white hover:bg-brand-strong/90 hover:border-brand-strong/90`
+const primaryBtn = `${baseBtn} border-brand-strong bg-brand-strong text-on-brand hover:bg-brand-strong/90 hover:border-brand-strong/90`
 const secondaryBtn = `${baseBtn} border-border bg-background text-foreground hover:border-brand-strong hover:text-brand-strong`
 
 const chip =
@@ -20,7 +20,7 @@ export function Footer() {
   const { t } = useTranslation()
 
   return (
-    <footer id="contact" className="py-10 md:py-16 bg-muted/30 border-t border-border reveal">
+    <footer id="contact" className="py-12 md:py-24 reveal">
       <div className="max-w-6xl mx-auto px-5 sm:px-6 lg:px-8">
         <div className="max-w-4xl mx-auto rounded-3xl border border-brand/25 bg-brand/5 px-5 py-8 md:px-12 md:py-12 text-center">
           <h2 className="section-title">{t("footer.ctaTitle")}</h2>
@@ -33,7 +33,7 @@ export function Footer() {
               {AI_TOOLS.map(({ key, icon: Icon }) => (
                 <li key={key} className={chip}>
                   {typeof Icon === "string" ? (
-                    <img src={Icon} alt="" className="w-4 h-4" />
+                    <img src={Icon} alt="" className={`w-4 h-4 ${key === "cursor" ? "dark:invert" : ""}`} />
                   ) : (
                     <Icon className="w-4 h-4 text-brand-strong" aria-hidden="true" />
                   )}

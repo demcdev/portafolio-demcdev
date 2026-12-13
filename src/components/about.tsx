@@ -10,7 +10,7 @@ export function About() {
   const serviceIcons = [<Code2 key="frontend" />, <ShoppingCart key="ecommerce" />, <Bot key="ai" />]
 
   return (
-    <section id="about" className="py-8 md:py-16 bg-muted/30 text-foreground overflow-hidden">
+    <section id="about" className="py-12 md:py-24 border-b border-border overflow-hidden">
       <div className="max-w-6xl mx-auto px-5 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-20">
           {/* Left Column - Content (Title + Description + Stats) */}
@@ -42,7 +42,7 @@ export function About() {
             {services.map((service, index) => (
               <div key={index} className="flex items-center gap-4 md:gap-6 group reveal-left" style={{ transitionDelay: `${index * 150}ms` }}>
                 <div className="relative">
-                  <div className="w-12 h-12 md:w-16 md:h-16 rounded-xl bg-background border border-border flex items-center justify-center text-brand-strong group-hover:bg-brand-strong group-hover:text-white transition-all duration-300 shadow-sm hover-lift">
+                  <div className="w-12 h-12 md:w-16 md:h-16 rounded-xl bg-background border border-border flex items-center justify-center text-brand-strong group-hover:bg-brand-strong group-hover:text-on-brand transition-all duration-300 shadow-sm hover-lift">
                     {serviceIcons[index]}
                   </div>
                   {/* Vertical Line Connector */}
