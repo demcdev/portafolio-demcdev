@@ -82,6 +82,9 @@
     "code": "Código",
     "items": {
       "juanValdez": "VTEX IO · Corregí la duplicación de productos en el minicart: +20 % conversiones",
+      "marioHernandez": "VTEX IO · Desarrollo y mantenimiento frontend con React y TypeScript",
+      "trendy": "VTEX IO · Desarrollo y mantenimiento frontend con React y TypeScript",
+      "keralty": "VTEX IO · Desarrollo y mantenimiento frontend con React y TypeScript",
       "uniandes": "VTEX IO · Rendimiento, accesibilidad y SEO técnico medidos en Lighthouse",
       "mattelsa": "VTEX IO · Desarrollo frontend con React y TypeScript",
       "vine": "VTEX IO · Desarrollo frontend con React y TypeScript",
@@ -89,7 +92,7 @@
       "roomi": "Shopify · Adaptación del tema con Liquid",
       "bancolombia": "PRAGMA · Componentes reutilizables en Angular y TypeScript",
       "mercadoLibre": "Proyecto personal · React, TypeScript y Tailwind",
-      "citas": "Proyecto personal · Agendamiento de citas en Angular"
+      "citasGo": "Proyecto personal · SaaS de reservas para negocios: app en Expo y panel en Next.js con Supabase"
     }
   },
   "stack": {

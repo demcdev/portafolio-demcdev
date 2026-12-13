@@ -1,5 +1,4 @@
 @import 'tailwindcss';
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
 
 @custom-variant dark (&:is(.dark *));
 
@@ -44,6 +43,11 @@
   --chart-4: oklch(0.828 0.189 84.429);
   --chart-5: oklch(0.769 0.188 70.08);
   --radius: 0.625rem;
+
+  /* Brand: decorative green for lines/borders; strong green for text and filled buttons (>=4.5:1 on white) */
+  --brand: #2ec766;
+  --brand-strong: #157a3c;
+  --tag: #192f5a;
   --sidebar: oklch(0.985 0 0);
   --sidebar-foreground: oklch(0.145 0 0);
   --sidebar-primary: oklch(0.205 0 0);
@@ -97,8 +101,13 @@
 }
 
 @theme inline {
-  --font-sans: 'Inter', system-ui, sans-serif;
-  --font-mono: 'JetBrains Mono', monospace;
+  --font-sans: 'Figtree', system-ui, sans-serif;
+  --font-display: 'Bricolage Grotesque', 'Figtree', system-ui, sans-serif;
+  --font-mono: ui-monospace, 'SFMono-Regular', Consolas, monospace;
+
+  --color-brand: var(--brand);
+  --color-brand-strong: var(--brand-strong);
+  --color-tag: var(--tag);
 
   --text-xs: var(--text-xs);
   --text-sm: var(--text-sm);
@@ -167,12 +176,16 @@
     line-height: var(--line-height-normal);
   }
 
-  h1 { @apply text-4xl font-black tracking-tight; line-height: var(--line-height-tight); }
-  h2 { @apply text-3xl font-bold tracking-tight; line-height: var(--line-height-tight); margin-top: 2rem; }
-  h3 { @apply text-2xl font-bold tracking-tight; line-height: var(--line-height-tight); }
-  h4 { @apply text-xl font-semibold tracking-tight; }
-  
-  p { @apply mb-4; }
+  h1, h2, h3, h4 { font-family: var(--font-display); letter-spacing: -0.02em; text-wrap: balance; }
+  h1 { @apply text-4xl font-extrabold; line-height: 1.05; }
+  h2 { @apply text-3xl font-bold; line-height: var(--line-height-tight); margin-top: 2rem; }
+  h3 { @apply text-2xl font-bold; line-height: var(--line-height-tight); }
+  h4 { @apply text-xl font-semibold; }
+
+  p { @apply mb-4; text-wrap: pretty; }
+
+  ::selection { background: color-mix(in oklab, var(--brand) 30%, transparent); }
+  :focus-visible { outline: 2px solid var(--brand-strong); outline-offset: 3px; }
 
   code, pre {
     @apply font-mono text-sm bg-muted p-1 rounded;
@@ -183,8 +196,7 @@
 @layer base {
   /* Prevent horizontal overflow globally */
   html, body {
-    overflow-x: hidden;
-    width: 100vw;
+    overflow-x: clip;
     position: relative;
     margin: 0;
     padding: 0;
@@ -221,6 +233,17 @@
     }
   }
   
+  /* Section headings: one scale for every section */
+  .section-title {
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 1.3rem + 2.4vw, 3rem);
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.025em;
+    margin-top: 0;
+    color: var(--foreground);
+  }
+
   /* Motion System Animations */
   @keyframes revealUp {
     from {
@@ -260,7 +283,6 @@
     opacity: 0;
     transform: translateY(30px);
     transition: opacity 0.8s var(--ease-out), transform 0.8s var(--ease-out);
-    will-change: transform, opacity;
   }
 
   .reveal.active {
@@ -302,7 +324,7 @@
     transition-delay: 0s !important;
   }
   
-  .reveal-up {
+  .reveal, .reveal-left, .reveal-right {
     transform: none !important;
     opacity: 1 !important;
   }

@@ -12,10 +12,10 @@ export function Hero() {
           <div className="flex-1 text-center md:text-left z-10">
             <h2 className="mt-0 text-2xl md:text-4xl font-bold mb-1 animate-reveal-up" style={{ animationDelay: '100ms', opacity: 0 }}>
               {t("hero.hello")}
-              <span className="text-[#2ec766]">.</span>
+              <span className="text-brand">.</span>
             </h2>
             <div className="flex items-center justify-center md:justify-start gap-4 mb-2 animate-reveal-up" style={{ animationDelay: '200ms', opacity: 0 }}>
-              <div className="h-[2px] w-12 bg-[#2ec766]" />
+              <div className="h-[2px] w-12 bg-brand" />
               <p className="text-lg md:text-2xl m-0 font-medium text-muted-foreground">
                 {t("hero.im")}
               </p>
@@ -28,7 +28,7 @@ export function Hero() {
             </p>
             
             <div className="flex flex-wrap justify-center md:justify-start gap-3 md:gap-4 animate-reveal-up" style={{ animationDelay: '400ms', opacity: 0 }}>
-              <Button asChild className="bg-[#2ec766] hover:bg-[#28b35c] text-white rounded-md px-8 py-4 md:py-6 text-lg font-semibold border-none transition-all hover-lift w-full sm:w-auto">
+              <Button asChild className="bg-brand-strong hover:bg-brand-strong/90 text-white rounded-md px-8 py-4 md:py-6 text-lg font-semibold border-none transition-all hover-lift w-full sm:w-auto">
                 <a href="mailto:demcdev@gmail.com">
                   {t("header.contact")}
                 </a>
@@ -45,11 +45,11 @@ export function Hero() {
           <div className="relative flex-1 flex justify-center md:justify-end animate-fade-in" style={{ animationDelay: '500ms', opacity: 0 }}>
             <div className="relative w-[220px] h-[220px] md:w-[450px] md:h-[450px]">
               {/* Circular Background with Gradient */}
-              <div className="absolute inset-0 rounded-full bg-gradient-to-br from-[#2ec766]/20 to-transparent border border-[#2ec766]/30 animate-pulse" />
-              <div className="absolute inset-4 rounded-full border-2 border-[#2ec766]/20" />
+              <div className="absolute inset-0 rounded-full bg-gradient-to-br from-brand/15 to-transparent border border-brand/30" />
+              <div className="absolute inset-4 rounded-full border-2 border-brand/20" />
               
               {/* Profile Image */}
-              <div className="absolute inset-0 rounded-full overflow-hidden border-4 border-[#2ec766]/40 shadow-[0_0_50px_rgba(46,199,102,0.2)]">
+              <div className="absolute inset-0 rounded-full overflow-hidden border-4 border-brand/40 shadow-[0_12px_32px_-12px_rgba(0,0,0,0.25)]">
                 <img
                   src="/diegomora.webp"
                   alt="Diego Mora"
@@ -58,8 +58,8 @@ export function Hero() {
               </div>
 
               {/* Decorative Elements */}
-              <div className="absolute -top-4 -left-4 text-4xl text-[#2ec766]/40 font-light rotate-12 select-none">&lt;</div>
-              <div className="absolute -bottom-4 -right-4 text-4xl text-[#2ec766]/40 font-light -rotate-12 select-none">&gt;</div>
+              <div className="absolute -top-4 -left-4 text-4xl text-brand/50 font-light rotate-12 select-none">&lt;</div>
+              <div className="absolute -bottom-4 -right-4 text-4xl text-brand/50 font-light -rotate-12 select-none">&gt;</div>
             </div>
           </div>
         </div>

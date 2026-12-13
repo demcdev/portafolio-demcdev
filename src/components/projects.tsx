@@ -15,12 +15,14 @@ const TAGS = {
   VTEX: { name: "Vtex IO", icon: "/tech/Vtex.svg" },
   SHOPIFY: { name: "Shopify", icon: "/tech/Shopify.svg" },
   SASS: { name: "Sass", icon: "/tech/Sass.svg" },
+  NEXT: { name: "Next.js", icon: "/tech/NextJS.svg" },
+  RN: { name: "React Native", icon: "/tech/React.svg" },
 } satisfies Record<string, Tag>
 
 type Project = {
   key: string
   title: string
-  link: string
+  link?: string
   github?: string
   image: string
   tags: Tag[]
@@ -34,6 +36,26 @@ const PROJECTS: Project[] = [
     title: "Tienda Juan Valdez",
     link: "https://www.tiendajuanvaldez.com/",
     image: "/projects/app-juan-valdez.webp",
+    tags: VTEX_STACK,
+  },
+  {
+    key: "marioHernandez",
+    title: "Tienda Mario Hernández",
+    link: "https://www.mariohernandez.com.co/",
+    image: "/projects/app-mario-hernandez.webp",
+    tags: VTEX_STACK,
+  },
+  {
+    key: "trendy",
+    title: "Tienda Trendy",
+    link: "https://www.maquillajetrendyshop.com/",
+    image: "/projects/app-trendy.webp",
+    tags: VTEX_STACK,
+  },
+  {
+    key: "keralty",
+    title: "Tienda Keralty",
+    image: "/projects/app-keralty.webp",
     tags: VTEX_STACK,
   },
   {
@@ -87,11 +109,11 @@ const PROJECTS: Project[] = [
     tags: [TAGS.REACT, TAGS.TYPESCRIPT, TAGS.TAILWIND],
   },
   {
-    key: "citas",
-    title: "App para agendar citas",
-    link: "https://app-agendamiento-citas.netlify.app/",
-    image: "/projects/app-citas.webp",
-    tags: [TAGS.ANGULAR, TAGS.HTML, TAGS.CSS, TAGS.JAVASCRIPT],
+    key: "citasGo",
+    title: "Citas Go",
+    link: "https://citasgo.vercel.app/",
+    image: "/projects/app-citas-go.webp",
+    tags: [TAGS.NEXT, TAGS.RN, TAGS.TYPESCRIPT],
   },
 ]
 
@@ -107,10 +129,10 @@ export function Projects() {
         {/* Header */}
         <div className="flex items-end justify-center mb-10 reveal">
           <div>
-            <h2 className="text-2xl md:text-4xl font-bold text-foreground text-center">
+            <h2 className="section-title text-center">
               {t("projects.title")}
             </h2>
-            <p className="mt-1 text-muted-foreground text-xs md:text-sm text-center">
+            <p className="mt-4 text-muted-foreground text-base md:text-lg text-center">
               {t("projects.subtitle")}
             </p>
           </div>
@@ -144,7 +166,7 @@ export function Projects() {
                   {project.tags.map((tag) => (
                     <span
                       key={tag.name}
-                      className="flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-[#192F5A] text-white"
+                      className="flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold bg-tag text-white"
                     >
                       <img src={tag.icon} alt="" className="w-3.5 h-3.5" />
                       {tag.name}
@@ -153,10 +175,12 @@ export function Projects() {
                 </div>
 
                 <div className="flex flex-wrap gap-2">
-                  <a href={project.link} target="_blank" rel="noopener noreferrer" className={linkClass}>
-                    <ExternalLink className="w-4 h-4" />
-                    {t("projects.preview")}
-                  </a>
+                  {project.link && (
+                    <a href={project.link} target="_blank" rel="noopener noreferrer" className={linkClass}>
+                      <ExternalLink className="w-4 h-4" />
+                      {t("projects.preview")}
+                    </a>
+                  )}
                   {project.github && (
                     <a href={project.github} target="_blank" rel="noopener noreferrer" className={linkClass}>
                       <Github className="w-4 h-4" />

@@ -7,7 +7,7 @@ const EMAIL = "demcdev@gmail.com"
 const CV_URL = "/files/CV_DiegoMora_FrontendDeveloper.pdf"
 
 const linkClass =
-  "inline-flex items-center gap-2 rounded-md border border-border bg-background px-4 py-2 text-sm font-semibold text-foreground hover:border-[#2ec766] hover:text-[#2ec766] transition-colors"
+  "inline-flex items-center gap-2 rounded-md border border-border bg-background px-4 py-2 text-sm font-semibold text-foreground hover:border-brand-strong hover:text-brand-strong transition-colors"
 
 export function Footer() {
   const { t } = useTranslation()
@@ -16,7 +16,7 @@ export function Footer() {
     <footer id="contact" className="py-10 md:py-16 bg-muted/30 border-t border-border reveal">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-8">
-          <h2 className="text-2xl md:text-4xl font-bold text-foreground">{t("footer.ctaTitle")}</h2>
+          <h2 className="section-title">{t("footer.ctaTitle")}</h2>
           <p className="mt-2 text-muted-foreground text-sm md:text-base">{t("footer.ctaSubtitle")}</p>
         </div>
 

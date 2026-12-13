@@ -28,10 +28,7 @@ export function TechStack() {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center mb-12">
-          <span className="text-xs uppercase tracking-[0.2em] text-muted-foreground">
-            {t("stack.toolkit")}
-          </span>
-          <h2 className="text-3xl md:text-5xl font-bold text-primary mt-3">
+          <h2 className="section-title">
             {t("stack.title")}
           </h2>
           <p className="mt-4 text-muted-foreground max-w-2xl mx-auto text-base md:text-lg">

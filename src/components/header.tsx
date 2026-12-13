@@ -26,7 +26,7 @@ export function Header() {
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <a href="#" className="flex items-center gap-2 font-semibold text-lg text-foreground">
-            <div className="w-8 h-8 rounded-lg bg-teal flex items-center justify-center border-4 border-[#2ec766]/40 shadow-[0_0_50px_rgba(46,199,102,0.2)]">
+            <div className="w-8 h-8 rounded-lg bg-teal flex items-center justify-center border-4 border-brand/40">
               <img src="/logo-dm.png" alt="Logo" className="object-contain" />
             </div>
           </a>

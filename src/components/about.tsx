@@ -15,7 +15,7 @@ export function About() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-20">
           {/* Left Column - Content (Title + Description + Stats) */}
           <div className="flex flex-col order-1 md:order-2 reveal-right" style={{ transitionDelay: '300ms' }}>
-            <h2 className="text-4xl md:text-6xl font-black mb-8 tracking-tighter uppercase">
+            <h2 className="section-title mb-8">
               {t("about.title")}
             </h2>
             <p className="text-base md:text-lg text-muted-foreground leading-relaxed mb-16 max-w-xl whitespace-pre-line">
@@ -26,10 +26,10 @@ export function About() {
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-6 sm:gap-8">
               {stats.map((stat, index) => (
                 <div key={index} className="flex flex-col gap-2 reveal" style={{ transitionDelay: `${400 + (index * 100)}ms` }}>
-                  <span className="text-3xl md:text-5xl font-black text-[#2ec766] tracking-tighter">
+                  <span className="font-display text-3xl md:text-[2.75rem] leading-none font-extrabold text-brand-strong tracking-tight tabular-nums">
                     {stat.value}
                   </span>
-                  <span className="text-[10px] md:text-sm text-muted-foreground font-bold uppercase tracking-widest leading-tight">
+                  <span className="text-xs md:text-sm text-muted-foreground font-semibold leading-snug">
                     {stat.label}
                   </span>
                 </div>
@@ -42,16 +42,16 @@ export function About() {
             {services.map((service, index) => (
               <div key={index} className="flex items-center gap-4 md:gap-6 group reveal-left" style={{ transitionDelay: `${index * 150}ms` }}>
                 <div className="relative">
-                  <div className="w-12 h-12 md:w-16 md:h-16 rounded-xl bg-background border border-border flex items-center justify-center text-[#2ec766] group-hover:bg-[#2ec766] group-hover:text-white transition-all duration-300 shadow-sm hover-lift">
+                  <div className="w-12 h-12 md:w-16 md:h-16 rounded-xl bg-background border border-border flex items-center justify-center text-brand-strong group-hover:bg-brand-strong group-hover:text-white transition-all duration-300 shadow-sm hover-lift">
                     {serviceIcons[index]}
                   </div>
                   {/* Vertical Line Connector */}
                   {index !== services.length - 1 && (
-                    <div className="absolute top-12 md:top-16 left-1/2 -translate-x-1/2 w-[2px] h-8 md:h-10 bg-gradient-to-b from-[#2ec766] to-transparent" />
+                    <div className="absolute top-12 md:top-16 left-1/2 -translate-x-1/2 w-[2px] h-8 md:h-10 bg-gradient-to-b from-brand to-transparent" />
                   )}
                 </div>
                 <div className="flex flex-col">
-                  <h3 className="text-lg md:text-2xl font-bold tracking-tight group-hover:text-[#2ec766] transition-colors">
+                  <h3 className="text-lg md:text-2xl font-bold tracking-tight group-hover:text-brand-strong transition-colors">
                     {service.title}
                   </h3>
                   <p className="text-xs md:text-sm text-muted-foreground mt-1">
